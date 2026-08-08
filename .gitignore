@@ -164,12 +164,24 @@ Temporary Items
 pipeline-a-hierarchical/data/awards_ALL_FY.csv
 pipeline-a-hierarchical/data/recipients_ALL_FY.csv
 
-# Large cleaned/raw data directories (too large for Git)
+# Cleaned output — regenerable from raw via clean_data.py, and far too large for Git
+# (recipients alone is 1.2 GB).
 pipeline-a-hierarchical/data/cleaned/
 pipeline-a-hierarchical/data/raw/
-pipeline-b-geography/data/agency-geography/
 pipeline-b-geography/data/basic-geography/cleaned/
 pipeline-b-geography/data/basic-geography/raw/
+pipeline-b-geography/data/agency-geography/cleaned/
+
+# By-agency geography source files. Untracked in Aug 2026: the re-collection took county
+# awarding from 21 agencies to 83, which grew the file from 83 MB to 209 MB — past GitHub's
+# 100 MB hard limit. Regenerable via `collect_geography.py agency --consolidate`, and the
+# per-unit checkpoints in _parts/ rebuild them in seconds.
+pipeline-b-geography/data/agency-geography/geo_*.csv
+!pipeline-b-geography/data/agency-geography/toptier_roster_cache.csv
+
+# Collection checkpoints — one file per unit, ~516 MB. Only needed to re-consolidate.
+pipeline-b-geography/data/basic-geography/_parts/
+pipeline-b-geography/data/agency-geography/_parts/
 
 # Forecast outputs are small — keep them tracked
 !pipeline-a-hierarchical/data/forecasts/
