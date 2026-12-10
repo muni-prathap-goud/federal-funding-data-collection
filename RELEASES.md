@@ -5,6 +5,12 @@ Details and the review behind each change: MODEL_CHANGELOG.md.
 
 Score = typical error across the 50 monthly Treasury series, as a share of the error of "same month last year" (below 1.0 beats it), one-off months removed. Total % = average miss on total federal outlays.
 
+## v6: the live version
+Tested on: live, from November 2026
+
+- From the P6 review: calendar share estimated from the last 5 years only; ensemble = ETS and ARIMA weighted by recent accuracy (Theta, worse at 3 of 4 steps, stays as its own line); Education Jun 2026 and SBA Jul 2026 registered as one-offs.
+- Not replay-tested. Published daily as <model>_v6 beside the original models and judged only on months Treasury publishes after each forecast is committed.
+
 ## v5: calendar effect scaled to each program's size
 Tested on: May - Oct 2026 (P6)
 

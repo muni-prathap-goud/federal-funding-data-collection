@@ -27,6 +27,7 @@ from fedflow import daily_model
 from fedflow.dts import daily_total_ex_debt, fetch_withdrawals
 
 N_JOBS = 4
+N_JOBS_V6 = 8
 # name: (months/quarters ahead, rolling origins for intervals, season, pandas freq, first period used)
 DATASETS = {
     "mts": dict(h=12, windows=24, season=12, freq="ME", train_from="2015-10-31"),
@@ -220,6 +221,25 @@ def forecast(data, as_of, name):
     return ledger.append_forecasts(out[cols])
 
 
+def forecast_mts_v6(data, as_of):
+    """Lineage v6 (fedflow/v6.py), published beside the original models as <model>_v6."""
+    from fedflow import v6
+    long = (data.rename(columns={"series_id": "unique_id", "period_end": "ds", "value": "y"})
+            [["unique_id", "ds", "y"]])
+    long = long[long["ds"] >= DATASETS["mts"]["train_from"]].copy()
+    long["ds"] = pd.to_datetime(long["ds"])
+    fc, bt, wts = v6.forecast(long, n_jobs=N_JOBS_V6)
+    out = v6.ledger_rows(fc, bt)
+    out["target_period"] = pd.to_datetime(out["target_period"]).dt.strftime("%Y-%m-%d")
+    out["as_of"], out["data_through"] = as_of, long["ds"].max().strftime("%Y-%m-%d")
+    out["created_at_utc"], out["code_commit"] = ledger.now_utc(), ledger.code_commit()
+    out["value"] = out["value"].round(2)
+    wts.rename_axis("series_id").reset_index().assign(data_through=out["data_through"].iloc[0]).to_csv(
+        ledger.STORE / "v6_ensemble_weights.csv", index=False)
+    return ledger.append_forecasts(out[["as_of", "created_at_utc", "data_through", "series_id", "model", "horizon",
+                                        "target_period", "quantity", "value", "code_commit"]])
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--as-of", default=date.today().isoformat())
@@ -238,6 +258,7 @@ def main():
         step(log, "score", score, a.as_of)
         if run("mts"):
             step(log, "forecast_mts", forecast, mts, a.as_of, "mts")
+            step(log, "forecast_mts_v6", forecast_mts_v6, mts, a.as_of)
         if run("usas"):
             step(log, "forecast_usaspending", forecast, usas, a.as_of, "usas")
         if run("dts"):

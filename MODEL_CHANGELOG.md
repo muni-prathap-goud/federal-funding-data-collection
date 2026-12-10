@@ -157,3 +157,42 @@ Biggest P5 misses (ensemble v4) and causes:
    no lapse, so it is tested live if one starts on Dec 12, 2026.
 3. International Assistance / International Affairs Nov -$19B, Dec +$24B: foreign-aid
    wind-down and rescissions (2025). A policy level shift; noted, no model change yet.
+
+## Review of P6 (written 2026-12-10, looking at P1-P6)
+Vertical, v4->v5 in P6 (calendar effect as a share of level): ensemble 0.628->0.619 and ets
+0.658->0.656 better; arima 0.620->0.628 and theta 0.658->0.693 worse. On total outlays v5 cut
+the August miss from +$84B to +$59B (ensemble) and May from +$18B to +$12B.
+Horizontal, current versions in P6: ensemble 0.619 (champion), arima 0.628, ets 0.656,
+theta 0.693. Best period so far for every model.
+The ensemble improved at every one of its four version steps; it is the model to publish.
+Theta got worse at three of its four steps: it does not take the calendar adjustment well.
+
+Over the six periods (total outlays, average % miss): the ensemble kept at v1 missed by 7.9,
+19.0, 12.5, 27.5, 9.5, 12.4%; the ensemble at each period's current version by 7.9, 3.9, 4.4,
+20.9, 5.7, 6.6%. "Same month last year": 11.4, 30.4, 9.2, 11.2, 9.8, 21.5%. (P4 includes the
+-$105B Education entry in September 2025.)
+
+Biggest P6 misses (ensemble v5) and causes:
+1. Total outlays Jul 2026 -$91B and Oct 2026 -$82B (forecast too low); Medicare Jul -$53B, HHS
+   Oct -$42B. August 1 and November 1, 2026 fell on a weekend, so July and October each gained a
+   Medicare payment. Even as a share of level the calendar effect is too small (~$47B vs a real
+   ~$55-60B): the share is still averaged over years when Medicare Advantage was a smaller part
+   of Medicare.
+   -> v6 candidate: estimate the calendar share from the last 5 years only.
+2. SBA Jul 2026 actual far above normal (-$55B miss), then the models carried it into August
+   (+$144B miss): a one-off SBA entry (loan re-estimate). Education Jun 2026 -$37B (+$59B miss):
+   another June re-estimate (as in 2017 and 2024).
+   -> Added both to fedflow/events.csv as one-offs (cleaned from training from now on).
+   -> v6 candidate: credit re-estimates recur every June-September at Education and SBA; their
+   size cannot be forecast, so report them as a separate "re-estimate risk" line beside the
+   forecast instead of letting them move the model.
+3. Theta: worse at 3 of 4 version steps. v6 candidate: ensemble of ETS and ARIMA only, Theta
+   kept as its own lineage for comparison.
+v6 is the first version for the live period (Nov 2026 onward); it is judged on live months only.
+
+## v6, the live version (written 2026-12-10, from the P6 review)
+Training without COVID and one-offs (now including Education Jun 2026 and SBA Jul 2026);
+holiday-aware payment-date shift, sized as a share of each series' level, the share estimated
+from the last 5 years only; ensemble = ETS and ARIMA weighted by recent accuracy (Theta still
+forecast as its own line). Code: fedflow/v6.py, published daily as <model>_v6. Judged on live
+months only, from November 2026.
