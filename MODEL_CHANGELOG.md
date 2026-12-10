@@ -3,7 +3,9 @@
 Each upgrade period ends with a review of the misses in that period only, then challengers are
 added with the evidence for them. Entries are written before the next period is scored, and are
 never edited afterwards; a later entry may say an earlier idea did not work.
-Scores come from `cycles.py`; one-month-ahead forecasts, all 50 monthly Treasury series.
+Scores come from `lineage.py`; one-month-ahead forecasts, all 50 monthly Treasury series.
+(The P1-P4 reviews below were run with `cycles.py`, an earlier champion/challenger script with the
+same scoring; it is not part of this branch. Entries that name it are kept as written.)
 
 ## v1, starting point (period P1: Nov 2023 - Apr 2024)
 Models: seasonal_naive (baseline), ets, theta, arima, ensemble (mean of ets, theta, arima).
