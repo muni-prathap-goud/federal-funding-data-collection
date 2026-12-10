@@ -38,6 +38,7 @@ VERSIONS = {
     "v2": dict(start="P2", cal="all", clean=False, weighted=True),
     "v3": dict(start="P4", cal="weekend", clean=False, weighted=True),
     "v4": dict(start="P5", cal="business", clean=True, weighted=True),
+    "v5": dict(start="P6", cal="business", clean=True, weighted=True, share=True),
 }
 CAL = {"all": shift, "weekend": shift_weekend, "business": shift_business}
 OUT = STORE / "lineage_mts.csv"
@@ -75,6 +76,20 @@ def cal_beta(train, fn):
     return (num / den.replace(0, np.nan)).fillna(0.0)
 
 
+def cal_share(train, fn):
+    """v5: per series, the calendar effect as a share of the series' average month over the
+    previous 12 months (training only). Returns (share, level now) per series."""
+    t = train.copy()
+    t["s"] = [fn(d) for d in t["ds"]]
+    g = t.groupby("unique_id")
+    lvl = g["y"].transform(lambda y: y.rolling(12).mean().shift(1))
+    dy, ds = (t["y"] - g["y"].shift(12)) / lvl, t["s"] - g["s"].shift(12)
+    ok = dy.notna() & (ds != 0) & (lvl.abs() > 0)
+    num = (dy * ds).where(ok, 0).groupby(t["unique_id"]).sum()
+    den = (ds ** 2).where(ok, 0).groupby(t["unique_id"]).sum()
+    return (num / den.replace(0, np.nan)).fillna(0.0), lvl
+
+
 def run_version(name, raw, cutoffs, n_jobs=8):
     cfg = VERSIONS[name]
     data = raw
@@ -88,7 +103,12 @@ def run_version(name, raw, cutoffs, n_jobs=8):
     for c in cutoffs:
         train = data[data["ds"] <= c].copy()
         target = c + pd.offsets.MonthEnd(1)
-        if fn:
+        if fn and cfg.get("share"):
+            k, lvl = cal_share(train, fn)
+            kk = train["unique_id"].map(k)
+            train["y"] = train["y"] - (kk * lvl.fillna(0)).values * [fn(d) for d in train["ds"]]
+            beta = k * train.groupby("unique_id")["y"].apply(lambda y: y.tail(12).mean())
+        elif fn:
             beta = cal_beta(train, fn)
             train["y"] = train["y"] - train["unique_id"].map(beta) * [fn(d) for d in train["ds"]]
         fc = sf.forecast(df=train[["unique_id", "ds", "y"]], h=1)

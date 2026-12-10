@@ -5,6 +5,15 @@ Details and the review behind each change: MODEL_CHANGELOG.md.
 
 Score = typical error across the 50 monthly Treasury series, as a share of the error of "same month last year" (below 1.0 beats it), one-off months removed. Total % = average miss on total federal outlays.
 
+## v5: calendar effect scaled to each program's size
+Tested on: May - Oct 2026 (P6)
+
+Built on December 10, 2026 by replaying history: every month was forecast using only data available before it, then compared with what Treasury published. Not a forecast made at the time.
+
+- From the P5 review: a moved payment date swings Medicare by about $55-60B, but the effect averaged since 2015 was $33B. It is now estimated as a share of each series' own level.
+- Against v4 in P6: better for the ensemble (0.628 -> 0.619) and ETS (0.658 -> 0.656); slightly worse for ARIMA and Theta.
+- Total outlays, ensemble 6.6% (v1 12.4%, baseline 21.5%). Best period so far.
+
 ## v4: holiday calendar, training without COVID and one-offs
 Tested on: Nov 2025 - Apr 2026 (P5)
 

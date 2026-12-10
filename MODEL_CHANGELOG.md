@@ -115,3 +115,45 @@ score, the best model's name). No P5 challenger was added or changed after that;
 above was already written. The tool now stops at `--upto`. Also added from a scan of history
 before P5: Education accounting entries Jun 2017, Sep 2022 (+$446B, loan forgiveness booked),
 Jul 2023, Aug 2023 (-$320B, reversal) to fedflow/events.csv, used by the cleaning above.
+
+## Switch to model lineages (2026-12-10)
+From here, every fix is applied to every model (ETS, Theta, ARIMA, ensemble), each model keeps
+its own version history, and two comparisons are reported: each model against its own previous
+version (vertical) and the current versions against each other (horizontal). See lineage.py.
+Versions rebuilt from the reviews above: v1 raw (P1); v2 calendar-adjusted data + accuracy-
+weighted ensemble (P2, from the P1/P2 reviews); v3 weekend-only calendar (P4, P3 review);
+v4 holiday calendar + training without COVID and one-offs (P5, P4 review). The calendar works
+for every model by adjusting the data: the payment-date effect is estimated per series from
+training data only, removed before fitting and added back to the forecast.
+
+## Review of P5 (written 2026-12-10, looking at P1-P5 only)
+Vertical, on each new version's first period:
+- v1->v2 (P2): better for all four models (ets 0.760->0.711, theta 0.734->0.711,
+  arima 0.798->0.758, ensemble 0.720->0.682).
+- v2->v3 (P4): worse for ets, theta and arima; only the ensemble improved (1.144->1.104).
+  The weekend-only calendar was a mistake, as P4 already suggested.
+- v3->v4 (P5): better for ets (0.895->0.855), arima (0.989->0.938), ensemble (0.928->0.864);
+  worse for theta (0.876->0.910), mostly on total outlays, Medicare and HHS.
+Horizontal, current versions in P5: ets 0.855, ensemble 0.864, theta 0.910, arima 0.938.
+
+Pros and cons seen so far:
+- ETS: weakest in v1, gains most from clean data and the calendar; best in P5.
+- Theta: steady on regular series; hurt when the calendar adjustment is too small (see below).
+- ARIMA: best single model in P3; noisier, worst of the four in P5.
+- Ensemble: best or second every period; improved at every version step.
+
+Biggest P5 misses (ensemble v4) and causes:
+1. Total outlays Nov 2025 +$84B and Mar 2026 +$54B (forecast too high); Medicare +$44B and
+   +$29B, HHS +$50B and +$25B. The calendar effect is too small for Medicare: a moved payment
+   date swings Medicare by about $55-60B (about $25B in a month that loses it, $145-150B in one
+   that gains it), but the estimate over the whole history since 2015 is $33B, because the
+   payment on the 1st was much smaller in early years. Nov 2025 lost a date while Nov 2024 gained
+   one: 2 x the ~$22B shortfall = $44B, Medicare's November miss.
+   -> **v5**: the calendar effect is estimated as a share of the series' own level (its average
+   month over the last 12 months), so it grows with the program. Through Oct 2025 this gives
+   Medicare $47B per date (was $33B) and total outlays $94B (was $74B).
+2. The rest of November's total miss (~$34B) overlaps the shutdown (lapse to Nov 12). CBO's
+   pattern puts about -$15B in November. Kept as an event adjustment for known lapses; P6 has
+   no lapse, so it is tested live if one starts on Dec 12, 2026.
+3. International Assistance / International Affairs Nov -$19B, Dec +$24B: foreign-aid
+   wind-down and rescissions (2025). A policy level shift; noted, no model change yet.

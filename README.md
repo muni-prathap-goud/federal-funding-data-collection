@@ -18,6 +18,7 @@ improved after each 6-month review (MODEL_CHANGELOG.md), and every model keeps i
 | 2 | payment-calendar adjustment, weighted ensemble | May 2024 - Apr 2025 (P2, P3) |
 | 3 | weekend-only calendar (did not work) | May - Oct 2025 (P4) |
 | 4 | holiday calendar, training without COVID and one-offs | Nov 2025 - Apr 2026 (P5) |
+| 5 | calendar effect scaled to each program's size | May - Oct 2026 (P6) |
 
 Versions v1-v5 were tested by replaying history on December 10, 2026 (each month forecast with only
 the data available before it). Live, timestamped forecasts start in November 2026. See RELEASES.md.
