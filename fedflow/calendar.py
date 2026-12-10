@@ -29,3 +29,16 @@ def shift_weekend(period_end):
     recur every year and are carried by the seasonal pattern (MODEL_CHANGELOG.md, P3 review)."""
     p = pd.Timestamp(period_end)
     return int(_shifted_weekend(p + pd.offsets.MonthBegin(1))) - int(_shifted_weekend(p.replace(day=1)))
+
+
+def _shifted_business(first_day):
+    from pandas.tseries.holiday import USFederalHolidayCalendar
+    hol = USFederalHolidayCalendar().holidays(first_day, first_day)
+    return first_day.weekday() >= 5 or (len(hol) > 0 and not (first_day.month == 1 and first_day.day == 1))
+
+
+def shift_business(period_end):
+    """Variant for arima_cal3: any non-business 1st (weekend or federal holiday) except
+    January 1. Added after Labor Day fell on September 1, 2025 (MODEL_CHANGELOG.md, P4 review)."""
+    p = pd.Timestamp(period_end)
+    return int(_shifted_business(p + pd.offsets.MonthBegin(1))) - int(_shifted_business(p.replace(day=1)))

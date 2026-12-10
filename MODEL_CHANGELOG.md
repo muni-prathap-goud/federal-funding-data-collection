@@ -76,3 +76,42 @@ Biggest misses and their causes:
    than the models' trend. Watch; a challenger needs a rate input, which is out of scope now.
 3. Income Security Feb 2025 -$47B: tax-refund season again (refundable credits, released from
    mid-February by law). Second time; noted for a later review.
+
+## Review of P4 (written 2026-12-10, looking at P1-P4 only): a sudden fall
+Champion during P4: arima_cal, scored 1.120. Every model scored above 1.0: in P4 nothing beat
+"same month last year" on a typical series. Best in P4 by the rule: seasonal_naive (1.000),
+then arima 1.042, pick_recent 1.087, ensemble_calfix 1.098. arima_cal2 (weekend-only) 1.166 did
+not help. Researched before changing anything:
+
+1. Education, Sep 2025: outlays of -$105B (agency and budget function). A downward re-estimate
+   of student-loan subsidy costs booked in one month: accounting, not cash. About $120B of the
+   $277B miss on total outlays in September.
+2. Last year's one-offs repeated: the baseline copied Education's +$87B (Jun 2024 re-estimate)
+   into Jun 2025 and SBA's $31B (May 2024) into May 2025; the models carry the same months in
+   their training data.
+3. Labor Day: September 1, 2025 was a Monday holiday, the only federal holiday other than
+   January 1 to fall on the 1st between 2015 and 2027. Medicare paid early: $141B in August,
+   $32B in September. The calendar rule knew only weekends and January 1.
+4. October 2025: November 1 was a Saturday (Medicare $151B in October, two payments) and the
+   shutdown ran October 1 - November 12. The calendar models were still $52B under.
+
+Changes (take effect from P5):
+- Rule change, selection: the champion is now the best model over the last two periods
+  (12 months) instead of one, scored without months listed as one-offs in fedflow/events.csv.
+  One 6-month period hit by three one-offs picked the baseline; that is noise, not skill.
+  Every score is still reported with and without event months.
+- Challenger **arima_cal3**: the payment-date shift counts any non-business 1st (weekend or
+  federal holiday) except January 1 (P3 finding).
+- Challenger **arima_cal3_clean**: arima_cal3 trained with event months replaced (COVID relief
+  Mar 2020 - Dec 2021 for all series; listed one-offs for their series) by the median of the
+  same calendar month in the surrounding years. Actuals are never changed for scoring.
+- Challenger **arima_cal3_shutdown** (total outlays only): arima_cal3 plus the CBO pattern
+  for a known lapse: $54B delayed, split by lapse days per month (Oct 2025 -$39B, Nov -$15B),
+  recovered +$27B in Dec 2025 and +$9B a month Jan-Mar 2026. Only used once a lapse has begun.
+
+Process note (2026-12-10): after the P4 changes above were written, `cycles.py table` printed
+summary rows for P5 and P6 before those periods were reviewed (one line each: the champion's
+score, the best model's name). No P5 challenger was added or changed after that; the P5 list
+above was already written. The tool now stops at `--upto`. Also added from a scan of history
+before P5: Education accounting entries Jun 2017, Sep 2022 (+$446B, loan forgiveness booked),
+Jul 2023, Aug 2023 (-$320B, reversal) to fedflow/events.csv, used by the cleaning above.

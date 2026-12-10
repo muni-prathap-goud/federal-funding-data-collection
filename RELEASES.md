@@ -5,6 +5,15 @@ Details and the review behind each change: MODEL_CHANGELOG.md.
 
 Score = typical error across the 50 monthly Treasury series, as a share of the error of "same month last year" (below 1.0 beats it), one-off months removed. Total % = average miss on total federal outlays.
 
+## v4: holiday calendar, training without COVID and one-offs
+Tested on: Nov 2025 - Apr 2026 (P5)
+
+Built on December 10, 2026 by replaying history: every month was forecast using only data available before it, then compared with what Treasury published. Not a forecast made at the time.
+
+- From the P4 review: the calendar counts any federal holiday on the 1st except January 1; models train on a copy of the history with COVID months and one-off accounting entries replaced (event register: fedflow/events.csv). Actuals used for scoring are never changed.
+- Against v3 in P5: better for ETS (0.895 -> 0.855), ARIMA (0.989 -> 0.938) and the ensemble (0.928 -> 0.864); worse for Theta (0.876 -> 0.910).
+- Total outlays, ensemble 5.7% (v1 9.5%, baseline 9.8%).
+
 ## v3: weekend-only calendar (did not work)
 Tested on: May - Oct 2025 (P4)
 

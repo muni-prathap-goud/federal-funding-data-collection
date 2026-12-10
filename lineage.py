@@ -27,7 +27,7 @@ from statsforecast import StatsForecast
 from statsforecast.models import AutoARIMA, AutoETS, AutoTheta
 
 from fedflow import ledger
-from fedflow.calendar import shift, shift_weekend
+from fedflow.calendar import shift, shift_business, shift_weekend
 from fedflow.config import STORE
 
 MEMBERS = ["ets", "theta", "arima"]
@@ -37,8 +37,9 @@ VERSIONS = {
     "v1": dict(start="P1", cal=None, clean=False, weighted=False),
     "v2": dict(start="P2", cal="all", clean=False, weighted=True),
     "v3": dict(start="P4", cal="weekend", clean=False, weighted=True),
+    "v4": dict(start="P5", cal="business", clean=True, weighted=True),
 }
-CAL = {"all": shift, "weekend": shift_weekend}
+CAL = {"all": shift, "weekend": shift_weekend, "business": shift_business}
 OUT = STORE / "lineage_mts.csv"
 # Upgrade periods: 6 months each. Each version is first judged on the period it starts in.
 PERIODS = [
