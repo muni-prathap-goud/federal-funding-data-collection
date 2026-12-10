@@ -35,6 +35,7 @@ LINEAGES = MEMBERS + ["ensemble"]
 # data setup per version, and the period it starts in (written from MODEL_CHANGELOG.md reviews)
 VERSIONS = {
     "v1": dict(start="P1", cal=None, clean=False, weighted=False),
+    "v2": dict(start="P2", cal="all", clean=False, weighted=True),
 }
 CAL = {"all": shift}
 OUT = STORE / "lineage_mts.csv"
