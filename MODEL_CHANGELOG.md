@@ -198,3 +198,30 @@ holiday-aware payment-date shift, sized as a share of each series' level, the sh
 from the last 5 years only; ensemble = ETS and ARIMA weighted by recent accuracy (Theta still
 forecast as its own line). Code: fedflow/v6.py, published daily as <model>_v6. Judged on live
 months only, from November 2026.
+
+## v6.1 (written 2026-12-10, after the first live score)
+The November 2026 score showed v6 at $476.6B for Small Business Administration against an actual
+of $0.11B. Two causes, confirmed by re-running November from October data with each fixed alone:
+1. The calendar share (v5 onward) divides a year-on-year change by the 12-month average. SBA's
+   average sits near zero, so its share came out at 3.2; General Services Administration (-9.0)
+   and Commerce and Housing Credit (-10.3) were also far outside any real payment-date effect.
+2. SBA's $10.75B one-off is in June 2026, but the register listed July, so June stayed in the
+   training data. Combined with the share of 3.2, it sent all three SBA models to $448-516B.
+Either fix alone brings SBA back under $1B; only the share fix repairs the other two series.
+Re-running the old code and register reproduces the published numbers exactly ($508.86B ETS,
+$515.77B Theta, $447.92B ARIMA), and total outlays are identical in all four combinations.
+
+Correction to the P6 review above: "SBA Jul 2026 actual far above normal (-$55B miss), then
++$144B in August" was this bug in v5's replay, not spending. Treasury's data has SBA at $0.10B in
+July and $0.17B in August; the real one-off is June 2026, $10.75B. The event register now says
+June 2026. The P6 entry is left as written, per the rule above.
+
+Fixes: the register now says June 2026 for SBA, and in fedflow/v6.py, _share: months whose 12-month average is under 25% of the series' typical
+size (median absolute month over the previous five years) are left out of the estimate, and a share
+outside +/-1.5 is set to zero. Real calendar effects are below 1 (Medicare 0.58, Other Defense Civil
+Programs 0.82). Check, November 2026 re-forecast from October data: total outlays unchanged; SBA
+$0.31B (actual $0.11B); largest miss across 50 series $27.7B instead of $490.7B; median error
+against the baseline 1.15 instead of 1.17 for the three-model average.
+
+The replay results for v5 use the same share and are not rerun here; their scores are medians
+across series, which one runaway series barely moves. November's live scores stay as recorded.

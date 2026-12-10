@@ -57,6 +57,7 @@ original notebooks and files. What changed and why: [MODEL_CHANGELOG.md](MODEL_C
 | v4 | Holiday calendar; training without COVID months and one-offs | Nov 2025 - Apr 2026 (P5) |
 | v5 | Calendar effect scaled to each program's size | May - Oct 2026 (P6) |
 | v6 | Calendar share from the last 5 years; ensemble of ETS and ARIMA | Live, from November 2026 |
+| v6.1 | Bug fix: calendar share guarded for series near zero; SBA one-off moved to June 2026 | Live, from December 2026 |
 
 The next version, v7, comes from the first live review after April 2027.
 

@@ -5,6 +5,15 @@ Details and the review behind each change: MODEL_CHANGELOG.md.
 
 Score = typical error across the 50 monthly Treasury series, as a share of the error of "same month last year" (below 1.0 beats it), one-off months removed. Total % = average miss on total federal outlays.
 
+## v6.1: bug fix for small series
+Live from December 11, 2026
+
+- Bug found by the first live score: v6 forecast Small Business Administration at $476.6B for November 2026; the actual was $0.11B. Two causes together: the calendar effect is sized as a share of a series' 12-month average, and SBA's average sits close to zero, so its share came out far too large; and SBA's June 2026 one-off was registered as July, so June stayed in the training data. Commerce and Housing Credit (-$10.6B against $2.5B) and General Services Administration had the same share problem.
+- Fix: months whose 12-month average is under a quarter of the series' typical size no longer count toward the share, and a share outside -1.5 to +1.5 is set to zero (no calendar effect for that series). Six of the 50 series change; Medicare and the total do not.
+- Re-forecasting November from October's data: SBA $0.31B instead of $490.9B; the largest miss across the 50 series falls from $490.7B to $27.7B; total outlays unchanged.
+- The SBA one-off is corrected to June 2026 ($10.75B), where it is in Treasury's data. It had been registered as July 2026, which was the same bug in v5's replay, read at the time as spending.
+- November's recorded scores are not changed: the ledger keeps every forecast as published, including the $476.6B miss.
+
 ## v6: the live version
 Tested on: live, from November 2026
 

@@ -118,7 +118,7 @@ def forecast_history(dim, scores):
     out = pd.concat([rep[cols], lv[cols]], ignore_index=True).merge(dim, on="series_id")
     out["miss_bn"] = (out.forecast_bn - out.actual_bn).abs()
     out["miss_pct"] = out.miss_bn / out.actual_bn.abs() * 100
-    return out.round({"forecast_bn": 3, "actual_bn": 3, "miss_bn": 3, "miss_pct": 2})
+    return out.round({"forecast_bn": 3, "actual_bn": 3, "miss_bn": 3, "miss_pct": 4})
 
 
 def reconciliation(act):

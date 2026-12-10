@@ -21,7 +21,7 @@ SERIES = {
     "education_reestimate_2023_07": ["mts.agency.2639", "mts.function.230", "mts.total"],
     "education_reversal_2023_08": ["mts.agency.2639", "mts.function.230", "mts.total"],
     "education_reestimate_2026_06": ["mts.agency.2639", "mts.function.230", "mts.total"],
-    "sba_2026_07": ["mts.agency.4455"],
+    "sba_2026_06": ["mts.agency.4455"],
 }
 ONE_OFF_KINDS = {"one_off", "accounting"}
 

@@ -23,6 +23,7 @@ from .events import clean_training
 
 MEMBERS = ["ets", "theta", "arima"]
 SHARE_YEARS = 5
+MIN_LEVEL, K_MAX = 0.25, 1.5   # v6.1 guards, see _share
 H, ORIGINS = 12, 24
 
 
@@ -35,9 +36,14 @@ def _share(train):
     lvl = g["y"].transform(lambda y: y.rolling(12).mean().shift(1))
     dy, ds = (t["y"] - g["y"].shift(12)) / lvl, t["s"] - g["s"].shift(12)
     recent = t["ds"] > t["ds"].max() - pd.DateOffset(years=SHARE_YEARS)
-    ok = recent & dy.notna() & (ds != 0) & (lvl.abs() > 0)
+    # v6.1: a share is only meaningful where the 12-month average is clearly away from zero.
+    # Months whose average is under a quarter of the series' typical size are skipped, and a
+    # share outside +/-K_MAX is treated as noise (k = 0, no calendar effect for that series).
+    typical = g["y"].transform(lambda y: y.abs().rolling(60, min_periods=12).median().shift(1))
+    ok = recent & dy.notna() & (ds != 0) & (lvl.abs() > MIN_LEVEL * typical)
     k = ((dy * ds).where(ok, 0).groupby(t["unique_id"]).sum()
          / (ds ** 2).where(ok, 0).groupby(t["unique_id"]).sum().replace(0, np.nan)).fillna(0.0)
+    k = k.where(k.abs() <= K_MAX, 0.0)
     return k, lvl
 
 
