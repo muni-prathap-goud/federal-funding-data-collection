@@ -17,3 +17,15 @@ def shift(period_end):
     this_first = p.replace(day=1)
     next_first = (p + pd.offsets.MonthBegin(1))
     return int(_shifted(next_first)) - int(_shifted(this_first))
+
+
+def _shifted_weekend(first_day):
+    return first_day.weekday() >= 5
+
+
+def shift_weekend(period_end):
+    """Weekend-only variant (model arima_cal2): New Year's Day is left out because Medicare,
+    the largest payment on the 1st, does not move for it, and the moves that do happen
+    recur every year and are carried by the seasonal pattern (MODEL_CHANGELOG.md, P3 review)."""
+    p = pd.Timestamp(period_end)
+    return int(_shifted_weekend(p + pd.offsets.MonthBegin(1))) - int(_shifted_weekend(p.replace(day=1)))

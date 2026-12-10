@@ -56,3 +56,23 @@ Biggest misses and their causes:
    6 months exist).
 3. Education Jun 2024 +$75B (both the agency and its budget function): a one-off accounting
    re-estimate of student loan costs, not a payment. No change; flag as one-off.
+
+## Review of P3 (written 2026-12-10, looking at P1-P3 only)
+Champion during P3: ensemble_cal, scored 0.859. Best in P3: **arima_cal 0.789** -> champion for
+P4. The P2 challengers both beat the champion: ensemble_calfix 0.827, pick_recent 0.847.
+P3 was a harder period for every model (the baseline did well: Nov 2024-Apr 2025 had few
+payment-date shifts).
+
+Biggest misses and their causes:
+1. Total outlays Dec 2024 +$52B and Jan 2025 -$53B (arima_cal), HHS Dec +$40B / Jan -$39B,
+   Medicare Dec +$25B / Jan -$28B. The calendar rule treats New Year's Day like a weekend for
+   every payment. History before P3 says Medicare does not move for it: when December 1 fell on
+   a weekend (2018, 2019) Medicare paid early, ~$77-83B in November and ~$24-26B in December,
+   but around January 1 December and January Medicare stay at a normal $45-70B every year.
+   SSI, VA and military pay do move for January 1, but they move every year, so the seasonal
+   pattern already carries that. The New Year's term adds nothing but confusion.
+   -> Challenger **arima_cal2**: ARIMA with the payment-date shift counted for weekends only.
+2. Treasury (agency) under by ~$30B in Dec, Feb and Mar: interest on the debt rising faster
+   than the models' trend. Watch; a challenger needs a rate input, which is out of scope now.
+3. Income Security Feb 2025 -$47B: tax-refund season again (refundable credits, released from
+   mid-February by law). Second time; noted for a later review.

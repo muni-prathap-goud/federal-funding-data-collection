@@ -5,6 +5,15 @@ Details and the review behind each change: MODEL_CHANGELOG.md.
 
 Score = typical error across the 50 monthly Treasury series, as a share of the error of "same month last year" (below 1.0 beats it), one-off months removed. Total % = average miss on total federal outlays.
 
+## v3: weekend-only calendar (did not work)
+Tested on: May - Oct 2025 (P4)
+
+Built on December 10, 2026 by replaying history: every month was forecast using only data available before it, then compared with what Treasury published. Not a forecast made at the time.
+
+- From the P3 review: Medicare does not move its payment for New Year's Day, so January 1 was dropped from the calendar rule.
+- Against v2 in P4: worse for ETS, Theta and ARIMA; only the ensemble improved (1.144 -> 1.104). Kept in the record as a fix that did not help.
+- P4 was hit by events no model could know: a -$105B Education accounting entry (Sep 2025), last year's one-offs repeated, and Labor Day on September 1. Total outlays, ensemble 20.9% (v1 27.5%, baseline 11.2%).
+
 ## v2: payment-calendar adjustment, weighted ensemble
 Tested on: May 2024 - Apr 2025 (P2, P3)
 
