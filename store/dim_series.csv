@@ -1,0 +1,191 @@
+series_id,source,measure,level,name,grain
+dts.total_ex_debt,DTS,cash_withdrawals,total,Daily cash withdrawals excluding debt,business_day
+mts.agency.1060,MTS,net_outlays,agency,Legislative Branch,month
+mts.agency.1140,MTS,net_outlays,agency,Judicial Branch,month
+mts.agency.1561,MTS,net_outlays,agency,Department of Agriculture,month
+mts.agency.1800,MTS,net_outlays,agency,Department of Commerce,month
+mts.agency.2570,MTS,net_outlays,agency,Department of Defense--Military Programs,month
+mts.agency.2639,MTS,net_outlays,agency,Department of Education,month
+mts.agency.2680,MTS,net_outlays,agency,Department of Energy,month
+mts.agency.3045,MTS,net_outlays,agency,Department of Health and Human Services,month
+mts.agency.3100,MTS,net_outlays,agency,Department of Homeland Security,month
+mts.agency.3286,MTS,net_outlays,agency,Department of Housing and Urban Development,month
+mts.agency.3430,MTS,net_outlays,agency,Department of the Interior,month
+mts.agency.3549,MTS,net_outlays,agency,Department of Justice,month
+mts.agency.3700,MTS,net_outlays,agency,Department of Labor,month
+mts.agency.3800,MTS,net_outlays,agency,Department of State,month
+mts.agency.4000,MTS,net_outlays,agency,Department of Transportation,month
+mts.agency.4200,MTS,net_outlays,agency,Department of the Treasury,month
+mts.agency.4264,MTS,net_outlays,agency,Department of Veterans Affairs,month
+mts.agency.4275,MTS,net_outlays,agency,Corps of Engineers,month
+mts.agency.4289,MTS,net_outlays,agency,Other Defense Civil Programs,month
+mts.agency.4300,MTS,net_outlays,agency,Environmental Protection Agency,month
+mts.agency.4320,MTS,net_outlays,agency,Executive Office of the President,month
+mts.agency.4334,MTS,net_outlays,agency,General Services Administration,month
+mts.agency.4380,MTS,net_outlays,agency,International Assistance Programs,month
+mts.agency.4392,MTS,net_outlays,agency,National Aeronautics and Space Administration,month
+mts.agency.4399,MTS,net_outlays,agency,National Science Foundation,month
+mts.agency.4436,MTS,net_outlays,agency,Office of Personnel Management,month
+mts.agency.4455,MTS,net_outlays,agency,Small Business Administration,month
+mts.agency.4620,MTS,net_outlays,agency,Social Security Administration,month
+mts.agency.5572,MTS,net_outlays,agency,Independent Agencies,month
+mts.agency.5690,MTS,net_outlays,agency,Undistributed Offsetting Receipts,month
+mts.function.140,MTS,net_outlays,function,National Defense,month
+mts.function.150,MTS,net_outlays,function,International Affairs,month
+mts.function.160,MTS,net_outlays,function,"General Science, Space, and Technology",month
+mts.function.170,MTS,net_outlays,function,Energy,month
+mts.function.180,MTS,net_outlays,function,Natural Resources and Environment,month
+mts.function.190,MTS,net_outlays,function,Agriculture,month
+mts.function.200,MTS,net_outlays,function,Commerce and Housing Credit,month
+mts.function.210,MTS,net_outlays,function,Transportation,month
+mts.function.220,MTS,net_outlays,function,Community and Regional Development,month
+mts.function.230,MTS,net_outlays,function,"Education, Training, Employment, and Social Services",month
+mts.function.240,MTS,net_outlays,function,Health,month
+mts.function.250,MTS,net_outlays,function,Medicare,month
+mts.function.260,MTS,net_outlays,function,Income Security,month
+mts.function.270,MTS,net_outlays,function,Social Security,month
+mts.function.280,MTS,net_outlays,function,Veterans Benefits and Services,month
+mts.function.290,MTS,net_outlays,function,Administration of Justice,month
+mts.function.300,MTS,net_outlays,function,General Government,month
+mts.function.320,MTS,net_outlays,function,Net Interest,month
+mts.function.330,MTS,net_outlays,function,Undistributed Offsetting Receipts,month
+mts.total,MTS,net_outlays,total,Total net outlays,month
+usas.agency.10,USAspending,obligations,agency,The Judicial Branch,quarter
+usas.agency.1100,USAspending,obligations,agency,Executive Office of the President,quarter
+usas.agency.1125,USAspending,obligations,agency,Peace Corps,quarter
+usas.agency.1133,USAspending,obligations,agency,United States Trade and Development Agency,quarter
+usas.agency.12,USAspending,obligations,agency,Department of Agriculture,quarter
+usas.agency.13,USAspending,obligations,agency,Department of Commerce,quarter
+usas.agency.14,USAspending,obligations,agency,Department of the Interior,quarter
+usas.agency.15,USAspending,obligations,agency,Department of Justice,quarter
+usas.agency.1601,USAspending,obligations,agency,Department of Labor,quarter
+usas.agency.1602,USAspending,obligations,agency,Pension Benefit Guaranty Corporation,quarter
+usas.agency.164,USAspending,obligations,agency,Inter-American Foundation,quarter
+usas.agency.166,USAspending,obligations,agency,African Development Foundation,quarter
+usas.agency.19,USAspending,obligations,agency,Department of State,quarter
+usas.agency.20,USAspending,obligations,agency,Department of the Treasury,quarter
+usas.agency.24,USAspending,obligations,agency,Office of Personnel Management,quarter
+usas.agency.247,USAspending,obligations,agency,400 Years of African-American History Commission,quarter
+usas.agency.25,USAspending,obligations,agency,National Credit Union Administration,quarter
+usas.agency.256,USAspending,obligations,agency,Commission On Combating Synthetic Opioid Trafficking,quarter
+usas.agency.27,USAspending,obligations,agency,Federal Communications Commission,quarter
+usas.agency.272,USAspending,obligations,agency,Congressional-Executive Commission on People's Republic of China,quarter
+usas.agency.28,USAspending,obligations,agency,Social Security Administration,quarter
+usas.agency.29,USAspending,obligations,agency,Federal Trade Commission,quarter
+usas.agency.290,USAspending,obligations,agency,Public Buildings Reform Board,quarter
+usas.agency.302,USAspending,obligations,agency,Administrative Conference of the U.S.,quarter
+usas.agency.306,USAspending,obligations,agency,Advisory Council on Historic Preservation,quarter
+usas.agency.309,USAspending,obligations,agency,Appalachian Regional Commission,quarter
+usas.agency.31,USAspending,obligations,agency,Nuclear Regulatory Commission,quarter
+usas.agency.310,USAspending,obligations,agency,Access Board,quarter
+usas.agency.313,USAspending,obligations,agency,Barry Goldwater Scholarship and Excellence In Education Foundation,quarter
+usas.agency.321,USAspending,obligations,agency,Commission for the Preservation of America's Heritage Abroad,quarter
+usas.agency.323,USAspending,obligations,agency,Commission of Fine Arts,quarter
+usas.agency.326,USAspending,obligations,agency,Commission on Civil Rights,quarter
+usas.agency.3301,USAspending,obligations,agency,John F. Kennedy Center for the Performing Arts,quarter
+usas.agency.338,USAspending,obligations,agency,Committee for Purchase from People Who Are Blind or Severely Disabled,quarter
+usas.agency.339,USAspending,obligations,agency,Commodity Futures Trading Commission,quarter
+usas.agency.34,USAspending,obligations,agency,International Trade Commission,quarter
+usas.agency.345,USAspending,obligations,agency,United States Court of Appeals for Veterans Claims,quarter
+usas.agency.347,USAspending,obligations,agency,Defense Nuclear Facilities Safety Board,quarter
+usas.agency.349,USAspending,obligations,agency,District of Columbia Courts,quarter
+usas.agency.36,USAspending,obligations,agency,Department of Veterans Affairs,quarter
+usas.agency.360,USAspending,obligations,agency,Federal Election Commission,quarter
+usas.agency.362,USAspending,obligations,agency,Federal Financial Institutions Examination Council,quarter
+usas.agency.368,USAspending,obligations,agency,Federal Mine Safety and Health Review Commission,quarter
+usas.agency.372,USAspending,obligations,agency,Harry S Truman Scholarship Foundation,quarter
+usas.agency.373,USAspending,obligations,agency,Institute of American Indian and Alaska Native Culture and Arts Development,quarter
+usas.agency.376,USAspending,obligations,agency,U.S. Interagency Council on Homelessness,quarter
+usas.agency.381,USAspending,obligations,agency,James Madison Memorial Fellowship Foundation,quarter
+usas.agency.382,USAspending,obligations,agency,Japan-United States Friendship Commission,quarter
+usas.agency.387,USAspending,obligations,agency,Marine Mammal Commission,quarter
+usas.agency.389,USAspending,obligations,agency,Merit Systems Protection Board,quarter
+usas.agency.394,USAspending,obligations,agency,National Capital Planning Commission,quarter
+usas.agency.413,USAspending,obligations,agency,National Council on Disability,quarter
+usas.agency.417,USAspending,obligations,agency,National Endowment for the Arts,quarter
+usas.agency.418,USAspending,obligations,agency,National Endowment for the Humanities,quarter
+usas.agency.420,USAspending,obligations,agency,National Labor Relations Board,quarter
+usas.agency.421,USAspending,obligations,agency,National Mediation Board,quarter
+usas.agency.424,USAspending,obligations,agency,National Transportation Safety Board,quarter
+usas.agency.431,USAspending,obligations,agency,Nuclear Waste Technical Review Board,quarter
+usas.agency.432,USAspending,obligations,agency,Occupational Safety and Health Review Commission,quarter
+usas.agency.434,USAspending,obligations,agency,Office of Government Ethics,quarter
+usas.agency.435,USAspending,obligations,agency,Office of Navajo and Hopi Indian Relocation,quarter
+usas.agency.45,USAspending,obligations,agency,Equal Employment Opportunity Commission,quarter
+usas.agency.47,USAspending,obligations,agency,General Services Administration,quarter
+usas.agency.471,USAspending,obligations,agency,Gulf Coast Ecosystem Restoration Council,quarter
+usas.agency.472,USAspending,obligations,agency,Surface Transportation Board,quarter
+usas.agency.473,USAspending,obligations,agency,Federal Permitting Improvement Steering Council,quarter
+usas.agency.474,USAspending,obligations,agency,Institute of Museum and Library Services,quarter
+usas.agency.485,USAspending,obligations,agency,Corporation for National and Community Service,quarter
+usas.agency.486,USAspending,obligations,agency,United States Enrichment Corporation Fund,quarter
+usas.agency.487,USAspending,obligations,agency,Morris K. Udall and Stewart L. Udall Foundation,quarter
+usas.agency.49,USAspending,obligations,agency,National Science Foundation,quarter
+usas.agency.5,USAspending,obligations,agency,Government Accountability Office,quarter
+usas.agency.50,USAspending,obligations,agency,Securities and Exchange Commission,quarter
+usas.agency.51,USAspending,obligations,agency,Federal Deposit Insurance Corporation,quarter
+usas.agency.510,USAspending,obligations,agency,United States Chemical Safety Board,quarter
+usas.agency.512,USAspending,obligations,agency,Presidio Trust,quarter
+usas.agency.513,USAspending,obligations,agency,Denali Commission,quarter
+usas.agency.514,USAspending,obligations,agency,U.S. Agency for Global Media,quarter
+usas.agency.517,USAspending,obligations,agency,Delta Regional Authority,quarter
+usas.agency.519,USAspending,obligations,agency,Vietnam Education Foundation,quarter
+usas.agency.524,USAspending,obligations,agency,Millennium Challenge Corporation,quarter
+usas.agency.525,USAspending,obligations,agency,Election Assistance Commission,quarter
+usas.agency.535,USAspending,obligations,agency,Privacy and Civil Liberties Oversight Board,quarter
+usas.agency.54,USAspending,obligations,agency,Federal Labor Relations Authority,quarter
+usas.agency.542,USAspending,obligations,agency,Council of the Inspectors General on Integrity and Efficiency,quarter
+usas.agency.569,USAspending,obligations,agency,Southwest Border Regional Commission,quarter
+usas.agency.573,USAspending,obligations,agency,Northern Border Regional Commission,quarter
+usas.agency.574,USAspending,obligations,agency,Southeast Crescent Regional Commission,quarter
+usas.agency.579,USAspending,obligations,agency,Patient-Centered Outcomes Research Trust Fund,quarter
+usas.agency.580,USAspending,obligations,agency,Corporation for Travel Promotion,quarter
+usas.agency.581,USAspending,obligations,agency,Consumer Financial Protection Bureau,quarter
+usas.agency.60,USAspending,obligations,agency,Railroad Retirement Board,quarter
+usas.agency.61,USAspending,obligations,agency,Consumer Product Safety Commission,quarter
+usas.agency.62,USAspending,obligations,agency,Office of Special Counsel,quarter
+usas.agency.65,USAspending,obligations,agency,Federal Maritime Commission,quarter
+usas.agency.68,USAspending,obligations,agency,Environmental Protection Agency,quarter
+usas.agency.69,USAspending,obligations,agency,Department of Transportation,quarter
+usas.agency.70,USAspending,obligations,agency,Department of Homeland Security,quarter
+usas.agency.71,USAspending,obligations,agency,Overseas Private Investment Corporation,quarter
+usas.agency.72,USAspending,obligations,agency,Agency for International Development,quarter
+usas.agency.73,USAspending,obligations,agency,Small Business Administration,quarter
+usas.agency.74,USAspending,obligations,agency,American Battle Monuments Commission,quarter
+usas.agency.75,USAspending,obligations,agency,Department of Health and Human Services,quarter
+usas.agency.77,USAspending,obligations,agency,U.S. International Development Finance Corporation,quarter
+usas.agency.7802,USAspending,obligations,agency,Farm Credit System Insurance Corporation,quarter
+usas.agency.80,USAspending,obligations,agency,National Aeronautics and Space Administration,quarter
+usas.agency.83,USAspending,obligations,agency,Export-Import Bank of the United States,quarter
+usas.agency.84,USAspending,obligations,agency,Armed Forces Retirement Home,quarter
+usas.agency.86,USAspending,obligations,agency,Department of Housing and Urban Development,quarter
+usas.agency.88,USAspending,obligations,agency,National Archives and Records Administration,quarter
+usas.agency.89,USAspending,obligations,agency,Department of Energy,quarter
+usas.agency.9,USAspending,obligations,agency,Legislative Branch Boards and Commissions,quarter
+usas.agency.90,USAspending,obligations,agency,Selective Service System,quarter
+usas.agency.91,USAspending,obligations,agency,Department of Education,quarter
+usas.agency.93,USAspending,obligations,agency,Federal Mediation and Conciliation Service,quarter
+usas.agency.9553,USAspending,obligations,agency,Court Services and Offender Supervision Agency,quarter
+usas.agency.96,USAspending,obligations,agency,Corps of Engineers - Civil Works,quarter
+usas.agency.97,USAspending,obligations,agency,Department of Defense,quarter
+usas.agency.unreported,USAspending,obligations,agency,Unreported Data,quarter
+usas.function.000,USAspending,obligations,function,Governmental Receipts,quarter
+usas.function.050,USAspending,obligations,function,National Defense,quarter
+usas.function.150,USAspending,obligations,function,International Affairs,quarter
+usas.function.250,USAspending,obligations,function,"General Science, Space, and Technology",quarter
+usas.function.270,USAspending,obligations,function,Energy,quarter
+usas.function.300,USAspending,obligations,function,Natural Resources and Environment,quarter
+usas.function.350,USAspending,obligations,function,Agriculture,quarter
+usas.function.370,USAspending,obligations,function,Commerce and Housing Credit,quarter
+usas.function.400,USAspending,obligations,function,Transportation,quarter
+usas.function.450,USAspending,obligations,function,Community and Regional Development,quarter
+usas.function.500,USAspending,obligations,function,"Education, Training, Employment, and Social Services",quarter
+usas.function.550,USAspending,obligations,function,Health,quarter
+usas.function.570,USAspending,obligations,function,Medicare,quarter
+usas.function.600,USAspending,obligations,function,Income Security,quarter
+usas.function.650,USAspending,obligations,function,Social Security,quarter
+usas.function.700,USAspending,obligations,function,Veterans Benefits and Services,quarter
+usas.function.750,USAspending,obligations,function,Administration of Justice,quarter
+usas.function.800,USAspending,obligations,function,General Government,quarter
+usas.function.900,USAspending,obligations,function,Net Interest,quarter
+usas.function.unreported,USAspending,obligations,function,Unreported Data,quarter

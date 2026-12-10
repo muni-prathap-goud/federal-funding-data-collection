@@ -1,0 +1,17 @@
+[project]
+name = "fedflow"
+version = "0.1.0"
+description = "Forecasts of US federal spending, published before each data release and scored after it"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "pandas>=2.2",
+    "numpy>=1.26",
+    "requests>=2.32",
+    "statsforecast>=2.0",
+    "pymysql>=1.2.4",
+    "cryptography>=51.0.1",
+    "python-dotenv>=1.2.4",
+]
+
+[tool.uv]
+package = false
