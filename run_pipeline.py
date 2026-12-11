@@ -240,6 +240,24 @@ def forecast_mts_v6(data, as_of):
                                         "target_period", "quantity", "value", "code_commit"]])
 
 
+def already_forecast(data, prefix, v6):
+    """True if the ledger already holds forecasts made from this data's latest period.
+    Monthly and quarterly data change once a month or quarter, so the models are refit only
+    when a new period has arrived; other daily runs fetch, score and stop there."""
+    led = ledger.read_ledger()
+    if led.empty:
+        return False
+    last = pd.to_datetime(data["period_end"]).max().strftime("%Y-%m-%d")
+    m = led["series_id"].str.startswith(prefix) & (led["data_through"] == last)
+    m &= led["model"].str.endswith("_v6") if v6 else ~led["model"].str.endswith("_v6")
+    return bool(m.any())
+
+
+def skip(log, name):
+    print(f"[skip] {name}: no new data since the last forecast", flush=True)
+    log.append(dict(run_id=RUN_ID, step=name, status="skipped", seconds=0, detail="no new data"))
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--as-of", default=date.today().isoformat())
@@ -257,10 +275,19 @@ def main():
             dts = step(log, "fetch_dts", fetch_dts, a.as_of)
         step(log, "score", score, a.as_of)
         if run("mts"):
-            step(log, "forecast_mts", forecast, mts, a.as_of, "mts")
-            step(log, "forecast_mts_v6", forecast_mts_v6, mts, a.as_of)
+            if already_forecast(mts, "mts.", v6=False):
+                skip(log, "forecast_mts")
+            else:
+                step(log, "forecast_mts", forecast, mts, a.as_of, "mts")
+            if already_forecast(mts, "mts.", v6=True):
+                skip(log, "forecast_mts_v6")
+            else:
+                step(log, "forecast_mts_v6", forecast_mts_v6, mts, a.as_of)
         if run("usas"):
-            step(log, "forecast_usaspending", forecast, usas, a.as_of, "usas")
+            if already_forecast(usas, "usas.", v6=False):
+                skip(log, "forecast_usaspending")
+            else:
+                step(log, "forecast_usaspending", forecast, usas, a.as_of, "usas")
         if run("dts"):
             step(log, "forecast_dts", forecast_dts, dts, a.as_of)
     except Exception:
