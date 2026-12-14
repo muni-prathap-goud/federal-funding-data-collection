@@ -4,6 +4,9 @@ Forecasts of US federal spending are published here before each official release
 Treasury publishes the real number. Every forecast goes into an append-only ledger (`store/`); its
 commit date proves it was made in advance.
 
+**Dashboards:** [Federal spending forecast on Tableau Public](https://public.tableau.com/app/profile/muniprathap.murari/viz/Federalspendingforecast/1Forecastvsactual).
+It has three pages: forecast vs actual for any of the 50 series, the data checks, and the model scorecard.
+
 ## First live result: November 2026
 
 The forecast was committed on December 10, 2026 at 10:27 AM PT, using data through October. Treasury
