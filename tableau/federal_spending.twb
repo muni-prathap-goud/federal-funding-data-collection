@@ -1,0 +1,1559 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<workbook original-version='18.1' source-build="2026.3.2 (20263.26.1120.1648)" source-platform='mac' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AnimationOnByDefault />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SheetIdentifierTracking />
+    <VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <preferences />
+  <datasources>
+    <datasource hasconnection='false' inline='true' name='Parameters' version='18.1'>
+      <aliases enabled='yes' />
+      <column alias='Total net outlays' caption='Series' datatype='string' name='[Series]' param-domain-type='list' role='measure' type='nominal' value='"mts.total"'>
+        <calculation class='tableau' formula='"mts.total"' />
+        <aliases>
+          <alias key='"mts.total"' value="Total net outlays" />
+          <alias key='"mts.agency.4275"' value="Corps of Engineers" />
+          <alias key='"mts.agency.1561"' value="Department of Agriculture" />
+          <alias key='"mts.agency.1800"' value="Department of Commerce" />
+          <alias key='"mts.agency.2570"' value="Department of Defense--Military Programs" />
+          <alias key='"mts.agency.2639"' value="Department of Education" />
+          <alias key='"mts.agency.2680"' value="Department of Energy" />
+          <alias key='"mts.agency.3045"' value="Department of Health and Human Services" />
+          <alias key='"mts.agency.3100"' value="Department of Homeland Security" />
+          <alias key='"mts.agency.3286"' value="Department of Housing and Urban Development" />
+          <alias key='"mts.agency.3549"' value="Department of Justice" />
+          <alias key='"mts.agency.3700"' value="Department of Labor" />
+          <alias key='"mts.agency.3800"' value="Department of State" />
+          <alias key='"mts.agency.4000"' value="Department of Transportation" />
+          <alias key='"mts.agency.4264"' value="Department of Veterans Affairs" />
+          <alias key='"mts.agency.3430"' value="Department of the Interior" />
+          <alias key='"mts.agency.4200"' value="Department of the Treasury" />
+          <alias key='"mts.agency.4300"' value="Environmental Protection Agency" />
+          <alias key='"mts.agency.4320"' value="Executive Office of the President" />
+          <alias key='"mts.agency.4334"' value="General Services Administration" />
+          <alias key='"mts.agency.5572"' value="Independent Agencies" />
+          <alias key='"mts.agency.4380"' value="International Assistance Programs" />
+          <alias key='"mts.agency.1140"' value="Judicial Branch" />
+          <alias key='"mts.agency.1060"' value="Legislative Branch" />
+          <alias key='"mts.agency.4392"' value="National Aeronautics and Space Administration" />
+          <alias key='"mts.agency.4399"' value="National Science Foundation" />
+          <alias key='"mts.agency.4436"' value="Office of Personnel Management" />
+          <alias key='"mts.agency.4289"' value="Other Defense Civil Programs" />
+          <alias key='"mts.agency.4455"' value="Small Business Administration" />
+          <alias key='"mts.agency.4620"' value="Social Security Administration" />
+          <alias key='"mts.agency.5690"' value="Undistributed Offsetting Receipts" />
+          <alias key='"mts.function.290"' value="Administration of Justice" />
+          <alias key='"mts.function.190"' value="Agriculture" />
+          <alias key='"mts.function.200"' value="Commerce and Housing Credit" />
+          <alias key='"mts.function.220"' value="Community and Regional Development" />
+          <alias key='"mts.function.230"' value="Education, Training, Employment, and Social Services" />
+          <alias key='"mts.function.170"' value="Energy" />
+          <alias key='"mts.function.300"' value="General Government" />
+          <alias key='"mts.function.160"' value="General Science, Space, and Technology" />
+          <alias key='"mts.function.240"' value="Health" />
+          <alias key='"mts.function.260"' value="Income Security" />
+          <alias key='"mts.function.150"' value="International Affairs" />
+          <alias key='"mts.function.250"' value="Medicare" />
+          <alias key='"mts.function.140"' value="National Defense" />
+          <alias key='"mts.function.180"' value="Natural Resources and Environment" />
+          <alias key='"mts.function.320"' value="Net Interest" />
+          <alias key='"mts.function.270"' value="Social Security" />
+          <alias key='"mts.function.210"' value="Transportation" />
+          <alias key='"mts.function.330"' value="Undistributed Offsetting Receipts (function)" />
+          <alias key='"mts.function.280"' value="Veterans Benefits and Services" />
+        </aliases>
+        <members>
+        <member alias="Total net outlays" value='"mts.total"' />
+        <member alias="Corps of Engineers" value='"mts.agency.4275"' />
+        <member alias="Department of Agriculture" value='"mts.agency.1561"' />
+        <member alias="Department of Commerce" value='"mts.agency.1800"' />
+        <member alias="Department of Defense--Military Programs" value='"mts.agency.2570"' />
+        <member alias="Department of Education" value='"mts.agency.2639"' />
+        <member alias="Department of Energy" value='"mts.agency.2680"' />
+        <member alias="Department of Health and Human Services" value='"mts.agency.3045"' />
+        <member alias="Department of Homeland Security" value='"mts.agency.3100"' />
+        <member alias="Department of Housing and Urban Development" value='"mts.agency.3286"' />
+        <member alias="Department of Justice" value='"mts.agency.3549"' />
+        <member alias="Department of Labor" value='"mts.agency.3700"' />
+        <member alias="Department of State" value='"mts.agency.3800"' />
+        <member alias="Department of Transportation" value='"mts.agency.4000"' />
+        <member alias="Department of Veterans Affairs" value='"mts.agency.4264"' />
+        <member alias="Department of the Interior" value='"mts.agency.3430"' />
+        <member alias="Department of the Treasury" value='"mts.agency.4200"' />
+        <member alias="Environmental Protection Agency" value='"mts.agency.4300"' />
+        <member alias="Executive Office of the President" value='"mts.agency.4320"' />
+        <member alias="General Services Administration" value='"mts.agency.4334"' />
+        <member alias="Independent Agencies" value='"mts.agency.5572"' />
+        <member alias="International Assistance Programs" value='"mts.agency.4380"' />
+        <member alias="Judicial Branch" value='"mts.agency.1140"' />
+        <member alias="Legislative Branch" value='"mts.agency.1060"' />
+        <member alias="National Aeronautics and Space Administration" value='"mts.agency.4392"' />
+        <member alias="National Science Foundation" value='"mts.agency.4399"' />
+        <member alias="Office of Personnel Management" value='"mts.agency.4436"' />
+        <member alias="Other Defense Civil Programs" value='"mts.agency.4289"' />
+        <member alias="Small Business Administration" value='"mts.agency.4455"' />
+        <member alias="Social Security Administration" value='"mts.agency.4620"' />
+        <member alias="Undistributed Offsetting Receipts" value='"mts.agency.5690"' />
+        <member alias="Administration of Justice" value='"mts.function.290"' />
+        <member alias="Agriculture" value='"mts.function.190"' />
+        <member alias="Commerce and Housing Credit" value='"mts.function.200"' />
+        <member alias="Community and Regional Development" value='"mts.function.220"' />
+        <member alias="Education, Training, Employment, and Social Services" value='"mts.function.230"' />
+        <member alias="Energy" value='"mts.function.170"' />
+        <member alias="General Government" value='"mts.function.300"' />
+        <member alias="General Science, Space, and Technology" value='"mts.function.160"' />
+        <member alias="Health" value='"mts.function.240"' />
+        <member alias="Income Security" value='"mts.function.260"' />
+        <member alias="International Affairs" value='"mts.function.150"' />
+        <member alias="Medicare" value='"mts.function.250"' />
+        <member alias="National Defense" value='"mts.function.140"' />
+        <member alias="Natural Resources and Environment" value='"mts.function.180"' />
+        <member alias="Net Interest" value='"mts.function.320"' />
+        <member alias="Social Security" value='"mts.function.270"' />
+        <member alias="Transportation" value='"mts.function.210"' />
+        <member alias="Undistributed Offsetting Receipts (function)" value='"mts.function.330"' />
+        <member alias="Veterans Benefits and Services" value='"mts.function.280"' />
+        </members>
+      </column>
+    </datasource>
+    <datasource caption="actuals" inline='true' name='federated.actuals' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption="actuals.csv" name='textscan.actuals'>
+            <connection class='textscan' directory="/Users/muniprathapmurari/fedflow_tableau_data" filename="actuals.csv" password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.actuals' name="actuals.csv" table='[actuals#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='string' name="series_id" ordinal='0' />
+            <column datatype='string' name="series_name" ordinal='1' />
+            <column datatype='string' name="level" ordinal='2' />
+            <column datatype='date' name="period_end" ordinal='3' />
+            <column datatype='real' name="actual_bn" ordinal='4' />
+          </columns>
+        </relation>
+      </connection>
+      <aliases enabled='yes' />
+
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname="/Users/muniprathapmurari/Documents/My Tableau Repository/Datasources/actuals.hyper" default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+
+      <object-graph>
+        <objects>
+          <object caption="actuals.csv" id='actuals_csv_ACTUALS0000000000000000000000000'>
+            <properties context=''>
+              <relation connection='textscan.actuals' name="actuals.csv" table='[actuals#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='string' name="series_id" ordinal='0' />
+            <column datatype='string' name="series_name" ordinal='1' />
+            <column datatype='string' name="level" ordinal='2' />
+            <column datatype='date' name="period_end" ordinal='3' />
+            <column datatype='real' name="actual_bn" ordinal='4' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption="forecasts" inline='true' name='federated.forecasts' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption="forecasts.csv" name='textscan.forecasts'>
+            <connection class='textscan' directory="/Users/muniprathapmurari/fedflow_tableau_data" filename="forecasts.csv" password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.forecasts' name="forecasts.csv" table='[forecasts#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='string' name="series_id" ordinal='0' />
+            <column datatype='string' name="model" ordinal='1' />
+            <column datatype='date' name="data_through" ordinal='2' />
+            <column datatype='date' name="target_period" ordinal='3' />
+            <column datatype='integer' name="horizon" ordinal='4' />
+            <column datatype='real' name="hi_50_bn" ordinal='5' />
+            <column datatype='real' name="hi_80_bn" ordinal='6' />
+            <column datatype='real' name="hi_95_bn" ordinal='7' />
+            <column datatype='real' name="lo_50_bn" ordinal='8' />
+            <column datatype='real' name="lo_80_bn" ordinal='9' />
+            <column datatype='real' name="lo_95_bn" ordinal='10' />
+            <column datatype='real' name="mean_bn" ordinal='11' />
+            <column datatype='string' name="model_name" ordinal='12' />
+            <column datatype='string' name="generation" ordinal='13' />
+            <column datatype='string' name="level" ordinal='14' />
+            <column datatype='string' name="series_name" ordinal='15' />
+          </columns>
+        </relation>
+      </connection>
+      <aliases enabled='yes' />
+    <column caption="Series match" datatype='boolean' name='[match]' role='dimension' type='nominal'><calculation class='tableau' formula="[series_id] = [Parameters].[Series]" /></column>
+    <column caption="Forecast" datatype='real' default-format='n#,##0.0' name='[f_mean]' role='measure' type='quantitative'><calculation class='tableau' formula='AVG(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [data_through]={FIXED : MAX([data_through])} THEN [mean_bn] END)' /></column>
+    <column caption="80% range, high" datatype='real' default-format='n#,##0.0' name='[f_hi]' role='measure' type='quantitative'><calculation class='tableau' formula='AVG(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [data_through]={FIXED : MAX([data_through])} THEN [hi_80_bn] END)' /></column>
+    <column caption="80% range, low" datatype='real' default-format='n#,##0.0' name='[f_lo]' role='measure' type='quantitative'><calculation class='tableau' formula='AVG(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [data_through]={FIXED : MAX([data_through])} THEN [lo_80_bn] END)' /></column>
+    <column caption="Commentary next" datatype='string' name='[c_next]' role='measure' type='nominal'><calculation class='tableau' formula='"Next: " + MIN(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [data_through]={FIXED : MAX([data_through])} AND [target_period]={FIXED : MIN(IF [model]="ensemble_v6" AND [data_through]={FIXED : MAX([data_through])} THEN [target_period] END)} THEN (DATENAME("month",[target_period]) + " " + STR(YEAR([target_period]))) END) + " forecast $" + (IF AVG(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [data_through]={FIXED : MAX([data_through])} AND [target_period]={FIXED : MIN(IF [model]="ensemble_v6" AND [data_through]={FIXED : MAX([data_through])} THEN [target_period] END)} THEN [mean_bn] END) &lt; 0 THEN "-" ELSE "" END + STR(INT(ROUND(ABS(AVG(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [data_through]={FIXED : MAX([data_through])} AND [target_period]={FIXED : MIN(IF [model]="ensemble_v6" AND [data_through]={FIXED : MAX([data_through])} THEN [target_period] END)} THEN [mean_bn] END)),1))) + "." + STR(INT(ROUND(ABS(AVG(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [data_through]={FIXED : MAX([data_through])} AND [target_period]={FIXED : MIN(IF [model]="ensemble_v6" AND [data_through]={FIXED : MAX([data_through])} THEN [target_period] END)} THEN [mean_bn] END))*10,0)) % 10)) + "B (80% range $" + (IF AVG(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [data_through]={FIXED : MAX([data_through])} AND [target_period]={FIXED : MIN(IF [model]="ensemble_v6" AND [data_through]={FIXED : MAX([data_through])} THEN [target_period] END)} THEN [lo_80_bn] END) &lt; 0 THEN "-" ELSE "" END + STR(INT(ROUND(ABS(AVG(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [data_through]={FIXED : MAX([data_through])} AND [target_period]={FIXED : MIN(IF [model]="ensemble_v6" AND [data_through]={FIXED : MAX([data_through])} THEN [target_period] END)} THEN [lo_80_bn] END)),1))) + "." + STR(INT(ROUND(ABS(AVG(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [data_through]={FIXED : MAX([data_through])} AND [target_period]={FIXED : MIN(IF [model]="ensemble_v6" AND [data_through]={FIXED : MAX([data_through])} THEN [target_period] END)} THEN [lo_80_bn] END))*10,0)) % 10)) + "B to $" + (IF AVG(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [data_through]={FIXED : MAX([data_through])} AND [target_period]={FIXED : MIN(IF [model]="ensemble_v6" AND [data_through]={FIXED : MAX([data_through])} THEN [target_period] END)} THEN [hi_80_bn] END) &lt; 0 THEN "-" ELSE "" END + STR(INT(ROUND(ABS(AVG(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [data_through]={FIXED : MAX([data_through])} AND [target_period]={FIXED : MIN(IF [model]="ensemble_v6" AND [data_through]={FIXED : MAX([data_through])} THEN [target_period] END)} THEN [hi_80_bn] END)),1))) + "." + STR(INT(ROUND(ABS(AVG(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [data_through]={FIXED : MAX([data_through])} AND [target_period]={FIXED : MIN(IF [model]="ensemble_v6" AND [data_through]={FIXED : MAX([data_through])} THEN [target_period] END)} THEN [hi_80_bn] END))*10,0)) % 10)) + "B). Treasury publishes it around the 8th business day of the following month."' /></column>
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname="/Users/muniprathapmurari/Documents/My Tableau Repository/Datasources/forecasts.hyper" default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+    <style>
+      <style-rule element='mark'>
+        <encoding attr='color' field='[:Measure Names]' type='palette'>
+            <map to='#1f5fd1'><bucket>&quot;[federated.forecasts].[usr:f_mean:qk]&quot;</bucket></map>
+            <map to='#9db8ea'><bucket>&quot;[federated.forecasts].[usr:f_hi:qk]&quot;</bucket></map>
+            <map to='#9db8ea'><bucket>&quot;[federated.forecasts].[usr:f_lo:qk]&quot;</bucket></map>
+        </encoding>
+      </style-rule>
+    </style>
+      <object-graph>
+        <objects>
+          <object caption="forecasts.csv" id='forecasts_csv_FORECASTS00000000000000000000000'>
+            <properties context=''>
+              <relation connection='textscan.forecasts' name="forecasts.csv" table='[forecasts#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='string' name="series_id" ordinal='0' />
+            <column datatype='string' name="model" ordinal='1' />
+            <column datatype='date' name="data_through" ordinal='2' />
+            <column datatype='date' name="target_period" ordinal='3' />
+            <column datatype='integer' name="horizon" ordinal='4' />
+            <column datatype='real' name="hi_50_bn" ordinal='5' />
+            <column datatype='real' name="hi_80_bn" ordinal='6' />
+            <column datatype='real' name="hi_95_bn" ordinal='7' />
+            <column datatype='real' name="lo_50_bn" ordinal='8' />
+            <column datatype='real' name="lo_80_bn" ordinal='9' />
+            <column datatype='real' name="lo_95_bn" ordinal='10' />
+            <column datatype='real' name="mean_bn" ordinal='11' />
+            <column datatype='string' name="model_name" ordinal='12' />
+            <column datatype='string' name="generation" ordinal='13' />
+            <column datatype='string' name="level" ordinal='14' />
+            <column datatype='string' name="series_name" ordinal='15' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption="live_scores" inline='true' name='federated.live_scores' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption="live_scores.csv" name='textscan.live_scores'>
+            <connection class='textscan' directory="/Users/muniprathapmurari/fedflow_tableau_data" filename="live_scores.csv" password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.live_scores' name="live_scores.csv" table='[live_scores#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='string' name="series_id" ordinal='0' />
+            <column datatype='string' name="series_name" ordinal='1' />
+            <column datatype='string' name="level" ordinal='2' />
+            <column datatype='string' name="model" ordinal='3' />
+            <column datatype='string' name="model_name" ordinal='4' />
+            <column datatype='date' name="data_through" ordinal='5' />
+            <column datatype='date' name="target_period" ordinal='6' />
+            <column datatype='integer' name="horizon" ordinal='7' />
+            <column datatype='real' name="forecast_bn" ordinal='8' />
+            <column datatype='real' name="actual_bn" ordinal='9' />
+            <column datatype='real' name="miss_bn" ordinal='10' />
+            <column datatype='real' name="miss_pct" ordinal='11' />
+            <column datatype='real' name="baseline_miss_bn" ordinal='12' />
+            <column datatype='boolean' name="beat_baseline" ordinal='13' />
+            <column datatype='boolean' name="inside_50" ordinal='14' />
+            <column datatype='boolean' name="inside_80" ordinal='15' />
+            <column datatype='boolean' name="inside_95" ordinal='16' />
+          </columns>
+        </relation>
+      </connection>
+      <aliases enabled='yes' />
+    <column caption="Series match" datatype='boolean' name='[match]' role='dimension' type='nominal'><calculation class='tableau' formula="[series_id] = [Parameters].[Series]" /></column>
+    <column caption="v6 forecast $B" datatype='real' default-format='n#,##0.0' name='[k_fc]' role='measure' type='quantitative'><calculation class='tableau' formula='AVG(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [target_period]={FIXED : MAX(IF [model]="ensemble_v6" THEN [target_period] END)} THEN [forecast_bn] END)' /></column>
+    <column caption="Actual $B" datatype='real' default-format='n#,##0.0' name='[k_act]' role='measure' type='quantitative'><calculation class='tableau' formula='AVG(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [target_period]={FIXED : MAX(IF [model]="ensemble_v6" THEN [target_period] END)} THEN [actual_bn] END)' /></column>
+    <column caption="Miss %" datatype='real' default-format='n#,##0.0' name='[k_miss]' role='measure' type='quantitative'><calculation class='tableau' formula='AVG(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [target_period]={FIXED : MAX(IF [model]="ensemble_v6" THEN [target_period] END)} THEN [miss_pct] END)' /></column>
+    <column caption="Latest month" datatype='string' name='[k_month]' role='measure' type='nominal'><calculation class='tableau' formula='MIN(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [target_period]={FIXED : MAX(IF [model]="ensemble_v6" THEN [target_period] END)} THEN (DATENAME("month",[target_period]) + " " + STR(YEAR([target_period]))) END)' /></column>
+    <column caption="Median miss %" datatype='real' default-format='n#,##0.0' name='[s_miss]' role='measure' type='quantitative'><calculation class='tableau' formula="MEDIAN([miss_pct])" /></column>
+    <column caption="Beat baseline %" datatype='real' default-format='n#,##0.0' name='[s_beat]' role='measure' type='quantitative'><calculation class='tableau' formula="AVG(IF [beat_baseline] THEN 100 ELSE 0 END)" /></column>
+    <column caption="Inside 80% range %" datatype='real' default-format='n#,##0.0' name='[s_in80]' role='measure' type='quantitative'><calculation class='tableau' formula="AVG(IF [inside_80] THEN 100 ELSE 0 END)" /></column>
+    <column caption="Commentary result" datatype='string' name='[c_result]' role='measure' type='nominal'><calculation class='tableau' formula='MIN(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [target_period]={FIXED : MAX(IF [model]="ensemble_v6" THEN [target_period] END)} THEN (DATENAME("month",[target_period]) + " " + STR(YEAR([target_period]))) END) + ": actual $" + (IF AVG(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [target_period]={FIXED : MAX(IF [model]="ensemble_v6" THEN [target_period] END)} THEN [actual_bn] END) &lt; 0 THEN "-" ELSE "" END + STR(INT(ROUND(ABS(AVG(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [target_period]={FIXED : MAX(IF [model]="ensemble_v6" THEN [target_period] END)} THEN [actual_bn] END)),1))) + "." + STR(INT(ROUND(ABS(AVG(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [target_period]={FIXED : MAX(IF [model]="ensemble_v6" THEN [target_period] END)} THEN [actual_bn] END))*10,0)) % 10)) + "B vs v6 forecast $" + (IF AVG(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [target_period]={FIXED : MAX(IF [model]="ensemble_v6" THEN [target_period] END)} THEN [forecast_bn] END) &lt; 0 THEN "-" ELSE "" END + STR(INT(ROUND(ABS(AVG(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [target_period]={FIXED : MAX(IF [model]="ensemble_v6" THEN [target_period] END)} THEN [forecast_bn] END)),1))) + "." + STR(INT(ROUND(ABS(AVG(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [target_period]={FIXED : MAX(IF [model]="ensemble_v6" THEN [target_period] END)} THEN [forecast_bn] END))*10,0)) % 10)) + "B, a " + (IF AVG(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [target_period]={FIXED : MAX(IF [model]="ensemble_v6" THEN [target_period] END)} THEN [miss_pct] END) &lt; 0 THEN "-" ELSE "" END + STR(INT(ROUND(ABS(AVG(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [target_period]={FIXED : MAX(IF [model]="ensemble_v6" THEN [target_period] END)} THEN [miss_pct] END)),1))) + "." + STR(INT(ROUND(ABS(AVG(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [target_period]={FIXED : MAX(IF [model]="ensemble_v6" THEN [target_period] END)} THEN [miss_pct] END))*10,0)) % 10)) + "% miss (forecast " + IIF(AVG(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [target_period]={FIXED : MAX(IF [model]="ensemble_v6" THEN [target_period] END)} THEN [forecast_bn] END) &gt; AVG(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [target_period]={FIXED : MAX(IF [model]="ensemble_v6" THEN [target_period] END)} THEN [actual_bn] END), "above", "below") + " actual), " + IIF(MIN(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [target_period]={FIXED : MAX(IF [model]="ensemble_v6" THEN [target_period] END)} THEN INT([inside_50]) END)=1, "inside the 50% range.", IIF(MIN(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [target_period]={FIXED : MAX(IF [model]="ensemble_v6" THEN [target_period] END)} THEN INT([inside_80]) END)=1, "inside the 80% range.", "outside the 80% range."))' /></column>
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname="/Users/muniprathapmurari/Documents/My Tableau Repository/Datasources/live_scores.hyper" default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+
+      <object-graph>
+        <objects>
+          <object caption="live_scores.csv" id='live_scores_csv_LIVESCORES0000000000000000000000'>
+            <properties context=''>
+              <relation connection='textscan.live_scores' name="live_scores.csv" table='[live_scores#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='string' name="series_id" ordinal='0' />
+            <column datatype='string' name="series_name" ordinal='1' />
+            <column datatype='string' name="level" ordinal='2' />
+            <column datatype='string' name="model" ordinal='3' />
+            <column datatype='string' name="model_name" ordinal='4' />
+            <column datatype='date' name="data_through" ordinal='5' />
+            <column datatype='date' name="target_period" ordinal='6' />
+            <column datatype='integer' name="horizon" ordinal='7' />
+            <column datatype='real' name="forecast_bn" ordinal='8' />
+            <column datatype='real' name="actual_bn" ordinal='9' />
+            <column datatype='real' name="miss_bn" ordinal='10' />
+            <column datatype='real' name="miss_pct" ordinal='11' />
+            <column datatype='real' name="baseline_miss_bn" ordinal='12' />
+            <column datatype='boolean' name="beat_baseline" ordinal='13' />
+            <column datatype='boolean' name="inside_50" ordinal='14' />
+            <column datatype='boolean' name="inside_80" ordinal='15' />
+            <column datatype='boolean' name="inside_95" ordinal='16' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption="forecast_history" inline='true' name='federated.history' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption="forecast_history.csv" name='textscan.history'>
+            <connection class='textscan' directory="/Users/muniprathapmurari/fedflow_tableau_data" filename="forecast_history.csv" password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.history' name="forecast_history.csv" table='[forecast_history#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='string' name="source" ordinal='0' />
+            <column datatype='string' name="period" ordinal='1' />
+            <column datatype='string' name="series_id" ordinal='2' />
+            <column datatype='date' name="target_period" ordinal='3' />
+            <column datatype='string' name="model" ordinal='4' />
+            <column datatype='string' name="version" ordinal='5' />
+            <column datatype='string' name="model_name" ordinal='6' />
+            <column datatype='boolean' name="in_force" ordinal='7' />
+            <column datatype='boolean' name="one_off" ordinal='8' />
+            <column datatype='real' name="forecast_bn" ordinal='9' />
+            <column datatype='real' name="actual_bn" ordinal='10' />
+            <column datatype='string' name="level" ordinal='11' />
+            <column datatype='string' name="series_name" ordinal='12' />
+            <column datatype='real' name="miss_bn" ordinal='13' />
+            <column datatype='real' name="miss_pct" ordinal='14' />
+          </columns>
+        </relation>
+      </connection>
+      <aliases enabled='yes' />
+    <column caption="Series match" datatype='boolean' name='[match]' role='dimension' type='nominal'><calculation class='tableau' formula="[series_id] = [Parameters].[Series]" /></column>
+    <column caption="Actual" datatype='real' default-format='n#,##0.0' name='[h_actual]' role='measure' type='quantitative'><calculation class='tableau' formula='AVG(IF [series_id] = [Parameters].[Series] AND [in_force] AND ([model]="ensemble" OR [model]="ensemble_v6") THEN [actual_bn] END)' /></column>
+    <column caption="Forecast (version in force)" datatype='real' default-format='n#,##0.0' name='[h_fc]' role='measure' type='quantitative'><calculation class='tableau' formula='AVG(IF [series_id] = [Parameters].[Series] AND [in_force] AND ([model]="ensemble" OR [model]="ensemble_v6") THEN [forecast_bn] END)' /></column>
+    <column caption="Baseline: same month last year" datatype='real' default-format='n#,##0.0' name='[h_base]' role='measure' type='quantitative'><calculation class='tableau' formula='AVG(IF [series_id] = [Parameters].[Series] AND [model]="seasonal_naive" THEN [forecast_bn] END)' /></column>
+    <column caption="Miss %" datatype='real' default-format='n#,##0.0' name='[h_miss]' role='measure' type='quantitative'><calculation class='tableau' formula='AVG(IF [series_id] = [Parameters].[Series] AND [in_force] AND ([model]="ensemble" OR [model]="ensemble_v6") THEN [miss_pct] END)' /></column>
+    <column caption="Avg miss %" datatype='real' default-format='n#,##0.0' name='[v_miss]' role='measure' type='quantitative'><calculation class='tableau' formula="AVG(IF [series_id] = [Parameters].[Series] AND NOT [one_off] THEN [miss_pct] END)" /></column>
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname="/Users/muniprathapmurari/Documents/My Tableau Repository/Datasources/history.hyper" default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+    <style>
+      <style-rule element='mark'>
+        <encoding attr='color' field='[:Measure Names]' type='palette'>
+            <map to='#333333'><bucket>&quot;[federated.history].[usr:h_actual:qk]&quot;</bucket></map>
+            <map to='#1f5fd1'><bucket>&quot;[federated.history].[usr:h_fc:qk]&quot;</bucket></map>
+            <map to='#e07b24'><bucket>&quot;[federated.history].[usr:h_base:qk]&quot;</bucket></map>
+        </encoding>
+      </style-rule>
+    </style>
+      <object-graph>
+        <objects>
+          <object caption="forecast_history.csv" id='forecast_history_csv_HISTORY0000000000000000000000000'>
+            <properties context=''>
+              <relation connection='textscan.history' name="forecast_history.csv" table='[forecast_history#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='string' name="source" ordinal='0' />
+            <column datatype='string' name="period" ordinal='1' />
+            <column datatype='string' name="series_id" ordinal='2' />
+            <column datatype='date' name="target_period" ordinal='3' />
+            <column datatype='string' name="model" ordinal='4' />
+            <column datatype='string' name="version" ordinal='5' />
+            <column datatype='string' name="model_name" ordinal='6' />
+            <column datatype='boolean' name="in_force" ordinal='7' />
+            <column datatype='boolean' name="one_off" ordinal='8' />
+            <column datatype='real' name="forecast_bn" ordinal='9' />
+            <column datatype='real' name="actual_bn" ordinal='10' />
+            <column datatype='string' name="level" ordinal='11' />
+            <column datatype='string' name="series_name" ordinal='12' />
+            <column datatype='real' name="miss_bn" ordinal='13' />
+            <column datatype='real' name="miss_pct" ordinal='14' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption="replay_by_period" inline='true' name='federated.by_period' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption="replay_by_period.csv" name='textscan.by_period'>
+            <connection class='textscan' directory="/Users/muniprathapmurari/fedflow_tableau_data" filename="replay_by_period.csv" password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.by_period' name="replay_by_period.csv" table='[replay_by_period#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='string' name="period" ordinal='0' />
+            <column datatype='string' name="months" ordinal='1' />
+            <column datatype='string' name="line" ordinal='2' />
+            <column datatype='string' name="version" ordinal='3' />
+            <column datatype='real' name="miss_pct" ordinal='4' />
+            <column datatype='string' name="note" ordinal='5' />
+          </columns>
+        </relation>
+      </connection>
+      <aliases enabled='yes' />
+
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname="/Users/muniprathapmurari/Documents/My Tableau Repository/Datasources/by_period.hyper" default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+
+      <object-graph>
+        <objects>
+          <object caption="replay_by_period.csv" id='replay_by_period_csv_BYPERIOD000000000000000000000000'>
+            <properties context=''>
+              <relation connection='textscan.by_period' name="replay_by_period.csv" table='[replay_by_period#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='string' name="period" ordinal='0' />
+            <column datatype='string' name="months" ordinal='1' />
+            <column datatype='string' name="line" ordinal='2' />
+            <column datatype='string' name="version" ordinal='3' />
+            <column datatype='real' name="miss_pct" ordinal='4' />
+            <column datatype='string' name="note" ordinal='5' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption="reconciliation" inline='true' name='federated.recon' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption="reconciliation.csv" name='textscan.recon'>
+            <connection class='textscan' directory="/Users/muniprathapmurari/fedflow_tableau_data" filename="reconciliation.csv" password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.recon' name="reconciliation.csv" table='[reconciliation#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='date' name="period_end" ordinal='0' />
+            <column datatype='real' name="by_agency_bn" ordinal='1' />
+            <column datatype='real' name="by_function_bn" ordinal='2' />
+            <column datatype='real' name="gap_mn" ordinal='3' />
+            <column datatype='boolean' name="within_5mn" ordinal='4' />
+          </columns>
+        </relation>
+      </connection>
+      <aliases enabled='yes' />
+    <column caption="Months reconciled" datatype='string' name='[r_ok]' role='measure' type='nominal'><calculation class='tableau' formula='STR(SUM(IF [within_5mn] THEN 1 ELSE 0 END)) + " of " + STR(COUNT([period_end]))' /></column>
+    <column caption="Largest gap $M" datatype='real' default-format='n#,##0.0' name='[r_max]' role='measure' type='quantitative'><calculation class='tableau' formula="ROUND(MAX(ABS([gap_mn])), 1)" /></column>
+    <column caption="Gap $M" datatype='real' default-format='n#,##0.0' name='[r_gap]' role='measure' type='quantitative'><calculation class='tableau' formula="ROUND(SUM([gap_mn]), 1)" /></column>
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname="/Users/muniprathapmurari/Documents/My Tableau Repository/Datasources/recon.hyper" default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+
+      <object-graph>
+        <objects>
+          <object caption="reconciliation.csv" id='reconciliation_csv_RECON000000000000000000000000000'>
+            <properties context=''>
+              <relation connection='textscan.recon' name="reconciliation.csv" table='[reconciliation#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='date' name="period_end" ordinal='0' />
+            <column datatype='real' name="by_agency_bn" ordinal='1' />
+            <column datatype='real' name="by_function_bn" ordinal='2' />
+            <column datatype='real' name="gap_mn" ordinal='3' />
+            <column datatype='boolean' name="within_5mn" ordinal='4' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption="medicaid_check" inline='true' name='federated.medicaid' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption="medicaid_check.csv" name='textscan.medicaid'>
+            <connection class='textscan' directory="/Users/muniprathapmurari/fedflow_tableau_data" filename="medicaid_check.csv" password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.medicaid' name="medicaid_check.csv" table='[medicaid_check#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='string' name="fiscal_year" ordinal='0' />
+            <column datatype='string' name="codes" ordinal='1' />
+            <column datatype='real' name="assistance_bn" ordinal='2' />
+            <column datatype='string' name="scope" ordinal='3' />
+          </columns>
+        </relation>
+      </connection>
+      <aliases enabled='yes' />
+
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname="/Users/muniprathapmurari/Documents/My Tableau Repository/Datasources/medicaid.hyper" default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+
+      <object-graph>
+        <objects>
+          <object caption="medicaid_check.csv" id='medicaid_check_csv_MEDICAID000000000000000000000000'>
+            <properties context=''>
+              <relation connection='textscan.medicaid' name="medicaid_check.csv" table='[medicaid_check#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='string' name="fiscal_year" ordinal='0' />
+            <column datatype='string' name="codes" ordinal='1' />
+            <column datatype='real' name="assistance_bn" ordinal='2' />
+            <column datatype='string' name="scope" ordinal='3' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name="Forecast vs actual">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontsize='13'>Forecast vs actual, one month ahead, $B. Black: actual. Blue: forecast. Orange: same month last year</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="forecast_history" name='federated.history' />
+            <datasource name='Parameters' />
+          </datasources>
+          <datasource-dependencies datasource='federated.history'>
+          <column datatype='date' name='[target_period]' role='dimension' type='ordinal' />
+          <column-instance column='[target_period]' derivation='Month-Trunc' name='[tmn:target_period:qk]' pivot='key' type='quantitative' />
+          <column caption="Actual" datatype='real' default-format='n#,##0.0' name='[h_actual]' role='measure' type='quantitative'><calculation class='tableau' formula='AVG(IF [series_id] = [Parameters].[Series] AND [in_force] AND ([model]="ensemble" OR [model]="ensemble_v6") THEN [actual_bn] END)' /></column>
+          <column-instance column='[h_actual]' derivation='User' name='[usr:h_actual:qk]' pivot='key' type='quantitative' />
+          <column caption="Forecast (version in force)" datatype='real' default-format='n#,##0.0' name='[h_fc]' role='measure' type='quantitative'><calculation class='tableau' formula='AVG(IF [series_id] = [Parameters].[Series] AND [in_force] AND ([model]="ensemble" OR [model]="ensemble_v6") THEN [forecast_bn] END)' /></column>
+          <column-instance column='[h_fc]' derivation='User' name='[usr:h_fc:qk]' pivot='key' type='quantitative' />
+          <column caption="Baseline: same month last year" datatype='real' default-format='n#,##0.0' name='[h_base]' role='measure' type='quantitative'><calculation class='tableau' formula='AVG(IF [series_id] = [Parameters].[Series] AND [model]="seasonal_naive" THEN [forecast_bn] END)' /></column>
+          <column-instance column='[h_base]' derivation='User' name='[usr:h_base:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+        <datasource-dependencies datasource='Parameters'>
+          <column caption='Series' datatype='string' name='[Series]' param-domain-type='list' role='measure' type='nominal' value='"mts.total"'><calculation class='tableau' formula='"mts.total"' /></column>
+        </datasource-dependencies>
+        <filter class='categorical' column='[federated.history].[:Measure Names]'>
+          <groupfilter function='union' user:op='manual'>
+            <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.history].[usr:h_actual:qk]&quot;' />
+            <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.history].[usr:h_fc:qk]&quot;' />
+            <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.history].[usr:h_base:qk]&quot;' />
+          </groupfilter>
+        </filter>
+          <slices>
+            <column>[federated.history].[:Measure Names]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class='Line' />
+            <encodings><color column='[federated.history].[:Measure Names]' /></encodings>
+            
+          </pane>
+        </panes>
+        <rows>[federated.history].[Multiple Values]</rows>
+        <cols>[federated.history].[tmn:target_period:qk]</cols>
+      </table>
+      <simple-id uuid='{C76CDC6B-4699-5A98-9D86-B5E3F7BCDF5F}' />
+    </worksheet>
+    <worksheet name="Miss by month">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontsize='13'>Forecast miss each month, % of actual</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="forecast_history" name='federated.history' />
+            <datasource name='Parameters' />
+          </datasources>
+          <datasource-dependencies datasource='federated.history'>
+          <column datatype='date' name='[target_period]' role='dimension' type='ordinal' />
+          <column-instance column='[target_period]' derivation='Month-Trunc' name='[tmn:target_period:qk]' pivot='key' type='quantitative' />
+          <column caption="Miss %" datatype='real' default-format='n#,##0.0' name='[h_miss]' role='measure' type='quantitative'><calculation class='tableau' formula='AVG(IF [series_id] = [Parameters].[Series] AND [in_force] AND ([model]="ensemble" OR [model]="ensemble_v6") THEN [miss_pct] END)' /></column>
+          <column-instance column='[h_miss]' derivation='User' name='[usr:h_miss:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+        <datasource-dependencies datasource='Parameters'>
+          <column caption='Series' datatype='string' name='[Series]' param-domain-type='list' role='measure' type='nominal' value='"mts.total"'><calculation class='tableau' formula='"mts.total"' /></column>
+        </datasource-dependencies>
+
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class='Bar' />
+            
+            <style><style-rule element='mark'><format attr='mark-color' value='#1f5fd1' /></style-rule></style>
+          </pane>
+        </panes>
+        <rows>[federated.history].[usr:h_miss:qk]</rows>
+        <cols>[federated.history].[tmn:target_period:qk]</cols>
+      </table>
+      <simple-id uuid='{05DEB1AC-3A9C-5EFE-AFF8-1F33FF48297F}' />
+    </worksheet>
+    <worksheet name="Next 12 months">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontsize='13'>What v6 expects next, $B. Dark line: forecast. Light lines: 80% range</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="forecasts" name='federated.forecasts' />
+            <datasource name='Parameters' />
+          </datasources>
+          <datasource-dependencies datasource='federated.forecasts'>
+          <column datatype='date' name='[target_period]' role='dimension' type='ordinal' />
+          <column-instance column='[target_period]' derivation='Month-Trunc' name='[tmn:target_period:qk]' pivot='key' type='quantitative' />
+          <column caption="Forecast" datatype='real' default-format='n#,##0.0' name='[f_mean]' role='measure' type='quantitative'><calculation class='tableau' formula='AVG(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [data_through]={FIXED : MAX([data_through])} THEN [mean_bn] END)' /></column>
+          <column-instance column='[f_mean]' derivation='User' name='[usr:f_mean:qk]' pivot='key' type='quantitative' />
+          <column caption="80% range, high" datatype='real' default-format='n#,##0.0' name='[f_hi]' role='measure' type='quantitative'><calculation class='tableau' formula='AVG(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [data_through]={FIXED : MAX([data_through])} THEN [hi_80_bn] END)' /></column>
+          <column-instance column='[f_hi]' derivation='User' name='[usr:f_hi:qk]' pivot='key' type='quantitative' />
+          <column caption="80% range, low" datatype='real' default-format='n#,##0.0' name='[f_lo]' role='measure' type='quantitative'><calculation class='tableau' formula='AVG(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [data_through]={FIXED : MAX([data_through])} THEN [lo_80_bn] END)' /></column>
+          <column-instance column='[f_lo]' derivation='User' name='[usr:f_lo:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+        <datasource-dependencies datasource='Parameters'>
+          <column caption='Series' datatype='string' name='[Series]' param-domain-type='list' role='measure' type='nominal' value='"mts.total"'><calculation class='tableau' formula='"mts.total"' /></column>
+        </datasource-dependencies>
+        <filter class='categorical' column='[federated.forecasts].[:Measure Names]'>
+          <groupfilter function='union' user:op='manual'>
+            <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.forecasts].[usr:f_mean:qk]&quot;' />
+            <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.forecasts].[usr:f_hi:qk]&quot;' />
+            <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.forecasts].[usr:f_lo:qk]&quot;' />
+          </groupfilter>
+        </filter>
+          <slices>
+            <column>[federated.forecasts].[:Measure Names]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class='Line' />
+            <encodings><color column='[federated.forecasts].[:Measure Names]' /></encodings>
+            
+          </pane>
+        </panes>
+        <rows>[federated.forecasts].[Multiple Values]</rows>
+        <cols>[federated.forecasts].[tmn:target_period:qk]</cols>
+      </table>
+      <simple-id uuid='{E7944E13-928F-5137-8A25-65F2C23260FE}' />
+    </worksheet>
+    <worksheet name="KPI forecast">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontsize='13'>v6 forecast, $B</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="live_scores" name='federated.live_scores' />
+            <datasource name='Parameters' />
+          </datasources>
+          <datasource-dependencies datasource='federated.live_scores'>
+          <column caption="v6 forecast $B" datatype='real' default-format='n#,##0.0' name='[k_fc]' role='measure' type='quantitative'><calculation class='tableau' formula='AVG(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [target_period]={FIXED : MAX(IF [model]="ensemble_v6" THEN [target_period] END)} THEN [forecast_bn] END)' /></column>
+          <column-instance column='[k_fc]' derivation='User' name='[usr:k_fc:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+        <datasource-dependencies datasource='Parameters'>
+          <column caption='Series' datatype='string' name='[Series]' param-domain-type='list' role='measure' type='nominal' value='"mts.total"'><calculation class='tableau' formula='"mts.total"' /></column>
+        </datasource-dependencies>
+
+          <aggregation value='true' />
+        </view>
+        <style><style-rule element='cell'><format attr='font-size' value='24' /><format attr='text-align' value='left' /></style-rule></style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class='Text' />
+            <encodings><text column='[federated.live_scores].[usr:k_fc:qk]' /></encodings>
+            
+          </pane>
+        </panes>
+        <rows></rows>
+        <cols></cols>
+      </table>
+      <simple-id uuid='{0F5E925E-0EEF-571A-A7F6-C87500601D17}' />
+    </worksheet>
+    <worksheet name="KPI actual">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontsize='13'>Actual, $B</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="live_scores" name='federated.live_scores' />
+            <datasource name='Parameters' />
+          </datasources>
+          <datasource-dependencies datasource='federated.live_scores'>
+          <column caption="Actual $B" datatype='real' default-format='n#,##0.0' name='[k_act]' role='measure' type='quantitative'><calculation class='tableau' formula='AVG(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [target_period]={FIXED : MAX(IF [model]="ensemble_v6" THEN [target_period] END)} THEN [actual_bn] END)' /></column>
+          <column-instance column='[k_act]' derivation='User' name='[usr:k_act:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+        <datasource-dependencies datasource='Parameters'>
+          <column caption='Series' datatype='string' name='[Series]' param-domain-type='list' role='measure' type='nominal' value='"mts.total"'><calculation class='tableau' formula='"mts.total"' /></column>
+        </datasource-dependencies>
+
+          <aggregation value='true' />
+        </view>
+        <style><style-rule element='cell'><format attr='font-size' value='24' /><format attr='text-align' value='left' /></style-rule></style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class='Text' />
+            <encodings><text column='[federated.live_scores].[usr:k_act:qk]' /></encodings>
+            
+          </pane>
+        </panes>
+        <rows></rows>
+        <cols></cols>
+      </table>
+      <simple-id uuid='{017740AD-2E31-5ECE-A50B-DDF4B673D1BB}' />
+    </worksheet>
+    <worksheet name="KPI miss">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontsize='13'>Miss %</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="live_scores" name='federated.live_scores' />
+            <datasource name='Parameters' />
+          </datasources>
+          <datasource-dependencies datasource='federated.live_scores'>
+          <column caption="Miss %" datatype='real' default-format='n#,##0.0' name='[k_miss]' role='measure' type='quantitative'><calculation class='tableau' formula='AVG(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [target_period]={FIXED : MAX(IF [model]="ensemble_v6" THEN [target_period] END)} THEN [miss_pct] END)' /></column>
+          <column-instance column='[k_miss]' derivation='User' name='[usr:k_miss:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+        <datasource-dependencies datasource='Parameters'>
+          <column caption='Series' datatype='string' name='[Series]' param-domain-type='list' role='measure' type='nominal' value='"mts.total"'><calculation class='tableau' formula='"mts.total"' /></column>
+        </datasource-dependencies>
+
+          <aggregation value='true' />
+        </view>
+        <style><style-rule element='cell'><format attr='font-size' value='24' /><format attr='text-align' value='left' /></style-rule></style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class='Text' />
+            <encodings><text column='[federated.live_scores].[usr:k_miss:qk]' /></encodings>
+            
+          </pane>
+        </panes>
+        <rows></rows>
+        <cols></cols>
+      </table>
+      <simple-id uuid='{3F9A5D3A-1BA7-5E90-BE15-5EB5824A4D66}' />
+    </worksheet>
+    <worksheet name="Commentary result">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontsize='13'>Latest month</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="live_scores" name='federated.live_scores' />
+            <datasource name='Parameters' />
+          </datasources>
+          <datasource-dependencies datasource='federated.live_scores'>
+          <column caption="Commentary result" datatype='string' name='[c_result]' role='measure' type='nominal'><calculation class='tableau' formula='MIN(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [target_period]={FIXED : MAX(IF [model]="ensemble_v6" THEN [target_period] END)} THEN (DATENAME("month",[target_period]) + " " + STR(YEAR([target_period]))) END) + ": actual $" + (IF AVG(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [target_period]={FIXED : MAX(IF [model]="ensemble_v6" THEN [target_period] END)} THEN [actual_bn] END) &lt; 0 THEN "-" ELSE "" END + STR(INT(ROUND(ABS(AVG(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [target_period]={FIXED : MAX(IF [model]="ensemble_v6" THEN [target_period] END)} THEN [actual_bn] END)),1))) + "." + STR(INT(ROUND(ABS(AVG(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [target_period]={FIXED : MAX(IF [model]="ensemble_v6" THEN [target_period] END)} THEN [actual_bn] END))*10,0)) % 10)) + "B vs v6 forecast $" + (IF AVG(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [target_period]={FIXED : MAX(IF [model]="ensemble_v6" THEN [target_period] END)} THEN [forecast_bn] END) &lt; 0 THEN "-" ELSE "" END + STR(INT(ROUND(ABS(AVG(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [target_period]={FIXED : MAX(IF [model]="ensemble_v6" THEN [target_period] END)} THEN [forecast_bn] END)),1))) + "." + STR(INT(ROUND(ABS(AVG(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [target_period]={FIXED : MAX(IF [model]="ensemble_v6" THEN [target_period] END)} THEN [forecast_bn] END))*10,0)) % 10)) + "B, a " + (IF AVG(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [target_period]={FIXED : MAX(IF [model]="ensemble_v6" THEN [target_period] END)} THEN [miss_pct] END) &lt; 0 THEN "-" ELSE "" END + STR(INT(ROUND(ABS(AVG(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [target_period]={FIXED : MAX(IF [model]="ensemble_v6" THEN [target_period] END)} THEN [miss_pct] END)),1))) + "." + STR(INT(ROUND(ABS(AVG(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [target_period]={FIXED : MAX(IF [model]="ensemble_v6" THEN [target_period] END)} THEN [miss_pct] END))*10,0)) % 10)) + "% miss (forecast " + IIF(AVG(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [target_period]={FIXED : MAX(IF [model]="ensemble_v6" THEN [target_period] END)} THEN [forecast_bn] END) &gt; AVG(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [target_period]={FIXED : MAX(IF [model]="ensemble_v6" THEN [target_period] END)} THEN [actual_bn] END), "above", "below") + " actual), " + IIF(MIN(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [target_period]={FIXED : MAX(IF [model]="ensemble_v6" THEN [target_period] END)} THEN INT([inside_50]) END)=1, "inside the 50% range.", IIF(MIN(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [target_period]={FIXED : MAX(IF [model]="ensemble_v6" THEN [target_period] END)} THEN INT([inside_80]) END)=1, "inside the 80% range.", "outside the 80% range."))' /></column>
+          <column-instance column='[c_result]' derivation='User' name='[usr:c_result:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+        <datasource-dependencies datasource='Parameters'>
+          <column caption='Series' datatype='string' name='[Series]' param-domain-type='list' role='measure' type='nominal' value='"mts.total"'><calculation class='tableau' formula='"mts.total"' /></column>
+        </datasource-dependencies>
+
+          <aggregation value='true' />
+        </view>
+        <style><style-rule element='cell'><format attr='font-size' value='11' /><format attr='text-align' value='left' /></style-rule></style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class='Text' />
+            <encodings><text column='[federated.live_scores].[usr:c_result:nk]' /></encodings>
+            
+          </pane>
+        </panes>
+        <rows></rows>
+        <cols></cols>
+      </table>
+      <simple-id uuid='{538878F4-F55D-5AFC-9962-BBDF1B477ECF}' />
+    </worksheet>
+    <worksheet name="Commentary next">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontsize='13'>Next</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="forecasts" name='federated.forecasts' />
+            <datasource name='Parameters' />
+          </datasources>
+          <datasource-dependencies datasource='federated.forecasts'>
+          <column caption="Commentary next" datatype='string' name='[c_next]' role='measure' type='nominal'><calculation class='tableau' formula='"Next: " + MIN(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [data_through]={FIXED : MAX([data_through])} AND [target_period]={FIXED : MIN(IF [model]="ensemble_v6" AND [data_through]={FIXED : MAX([data_through])} THEN [target_period] END)} THEN (DATENAME("month",[target_period]) + " " + STR(YEAR([target_period]))) END) + " forecast $" + (IF AVG(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [data_through]={FIXED : MAX([data_through])} AND [target_period]={FIXED : MIN(IF [model]="ensemble_v6" AND [data_through]={FIXED : MAX([data_through])} THEN [target_period] END)} THEN [mean_bn] END) &lt; 0 THEN "-" ELSE "" END + STR(INT(ROUND(ABS(AVG(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [data_through]={FIXED : MAX([data_through])} AND [target_period]={FIXED : MIN(IF [model]="ensemble_v6" AND [data_through]={FIXED : MAX([data_through])} THEN [target_period] END)} THEN [mean_bn] END)),1))) + "." + STR(INT(ROUND(ABS(AVG(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [data_through]={FIXED : MAX([data_through])} AND [target_period]={FIXED : MIN(IF [model]="ensemble_v6" AND [data_through]={FIXED : MAX([data_through])} THEN [target_period] END)} THEN [mean_bn] END))*10,0)) % 10)) + "B (80% range $" + (IF AVG(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [data_through]={FIXED : MAX([data_through])} AND [target_period]={FIXED : MIN(IF [model]="ensemble_v6" AND [data_through]={FIXED : MAX([data_through])} THEN [target_period] END)} THEN [lo_80_bn] END) &lt; 0 THEN "-" ELSE "" END + STR(INT(ROUND(ABS(AVG(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [data_through]={FIXED : MAX([data_through])} AND [target_period]={FIXED : MIN(IF [model]="ensemble_v6" AND [data_through]={FIXED : MAX([data_through])} THEN [target_period] END)} THEN [lo_80_bn] END)),1))) + "." + STR(INT(ROUND(ABS(AVG(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [data_through]={FIXED : MAX([data_through])} AND [target_period]={FIXED : MIN(IF [model]="ensemble_v6" AND [data_through]={FIXED : MAX([data_through])} THEN [target_period] END)} THEN [lo_80_bn] END))*10,0)) % 10)) + "B to $" + (IF AVG(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [data_through]={FIXED : MAX([data_through])} AND [target_period]={FIXED : MIN(IF [model]="ensemble_v6" AND [data_through]={FIXED : MAX([data_through])} THEN [target_period] END)} THEN [hi_80_bn] END) &lt; 0 THEN "-" ELSE "" END + STR(INT(ROUND(ABS(AVG(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [data_through]={FIXED : MAX([data_through])} AND [target_period]={FIXED : MIN(IF [model]="ensemble_v6" AND [data_through]={FIXED : MAX([data_through])} THEN [target_period] END)} THEN [hi_80_bn] END)),1))) + "." + STR(INT(ROUND(ABS(AVG(IF [series_id] = [Parameters].[Series] AND [model]="ensemble_v6" AND [data_through]={FIXED : MAX([data_through])} AND [target_period]={FIXED : MIN(IF [model]="ensemble_v6" AND [data_through]={FIXED : MAX([data_through])} THEN [target_period] END)} THEN [hi_80_bn] END))*10,0)) % 10)) + "B). Treasury publishes it around the 8th business day of the following month."' /></column>
+          <column-instance column='[c_next]' derivation='User' name='[usr:c_next:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+        <datasource-dependencies datasource='Parameters'>
+          <column caption='Series' datatype='string' name='[Series]' param-domain-type='list' role='measure' type='nominal' value='"mts.total"'><calculation class='tableau' formula='"mts.total"' /></column>
+        </datasource-dependencies>
+
+          <aggregation value='true' />
+        </view>
+        <style><style-rule element='cell'><format attr='font-size' value='11' /><format attr='text-align' value='left' /></style-rule></style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class='Text' />
+            <encodings><text column='[federated.forecasts].[usr:c_next:nk]' /></encodings>
+            
+          </pane>
+        </panes>
+        <rows></rows>
+        <cols></cols>
+      </table>
+      <simple-id uuid='{7A7925F9-C60B-564A-BBCA-C4FAB26F25BE}' />
+    </worksheet>
+    <worksheet name="Reconciliation gap">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontsize='13'>Outlays by agency minus outlays by function, $M (run stops beyond ±5)</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="reconciliation" name='federated.recon' />
+          </datasources>
+          <datasource-dependencies datasource='federated.recon'>
+          <column datatype='date' name='[period_end]' role='dimension' type='ordinal' />
+          <column-instance column='[period_end]' derivation='Month-Trunc' name='[tmn:period_end:qk]' pivot='key' type='quantitative' />
+          <column caption="Gap $M" datatype='real' default-format='n#,##0.0' name='[r_gap]' role='measure' type='quantitative'><calculation class='tableau' formula="ROUND(SUM([gap_mn]), 1)" /></column>
+          <column-instance column='[r_gap]' derivation='User' name='[usr:r_gap:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class='Line' />
+            
+            <style><style-rule element='mark'><format attr='mark-color' value='#1f5fd1' /></style-rule></style>
+          </pane>
+        </panes>
+        <rows>[federated.recon].[usr:r_gap:qk]</rows>
+        <cols>[federated.recon].[tmn:period_end:qk]</cols>
+      </table>
+      <simple-id uuid='{072BCB74-1F29-5734-B7C0-A7A64E5B190E}' />
+    </worksheet>
+    <worksheet name="Months reconciled">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontsize='13'>Months reconciled</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="reconciliation" name='federated.recon' />
+          </datasources>
+          <datasource-dependencies datasource='federated.recon'>
+          <column caption="Months reconciled" datatype='string' name='[r_ok]' role='measure' type='nominal'><calculation class='tableau' formula='STR(SUM(IF [within_5mn] THEN 1 ELSE 0 END)) + " of " + STR(COUNT([period_end]))' /></column>
+          <column-instance column='[r_ok]' derivation='User' name='[usr:r_ok:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+
+          <aggregation value='true' />
+        </view>
+        <style><style-rule element='cell'><format attr='font-size' value='24' /><format attr='text-align' value='left' /></style-rule></style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class='Text' />
+            <encodings><text column='[federated.recon].[usr:r_ok:nk]' /></encodings>
+            
+          </pane>
+        </panes>
+        <rows></rows>
+        <cols></cols>
+      </table>
+      <simple-id uuid='{40C1D5CE-AF75-5E43-BB35-E6E633711253}' />
+    </worksheet>
+    <worksheet name="Largest gap">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontsize='13'>Largest gap, $M</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="reconciliation" name='federated.recon' />
+          </datasources>
+          <datasource-dependencies datasource='federated.recon'>
+          <column caption="Largest gap $M" datatype='real' default-format='n#,##0.0' name='[r_max]' role='measure' type='quantitative'><calculation class='tableau' formula="ROUND(MAX(ABS([gap_mn])), 1)" /></column>
+          <column-instance column='[r_max]' derivation='User' name='[usr:r_max:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+
+          <aggregation value='true' />
+        </view>
+        <style><style-rule element='cell'><format attr='font-size' value='24' /><format attr='text-align' value='left' /></style-rule></style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class='Text' />
+            <encodings><text column='[federated.recon].[usr:r_max:qk]' /></encodings>
+            
+          </pane>
+        </panes>
+        <rows></rows>
+        <cols></cols>
+      </table>
+      <simple-id uuid='{62FD8318-1038-523D-B57D-9415A80AAB20}' />
+    </worksheet>
+    <worksheet name="Medicaid codes">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontsize='13'>$650B looked missing until both award-code sets were queried ($B, first three quarters)</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="medicaid_check" name='federated.medicaid' />
+          </datasources>
+          <datasource-dependencies datasource='federated.medicaid'>
+          <column datatype='string' name='[fiscal_year]' role='dimension' type='nominal' />
+          <column-instance column='[fiscal_year]' derivation='None' name='[none:fiscal_year:nk]' pivot='key' type='nominal' />
+          <column datatype='string' name='[codes]' role='dimension' type='nominal' />
+          <column-instance column='[codes]' derivation='None' name='[none:codes:nk]' pivot='key' type='nominal' />
+          <column datatype='real' name='[assistance_bn]' role='measure' type='quantitative' />
+          <column-instance column='[assistance_bn]' derivation='Sum' name='[sum:assistance_bn:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class='Bar' />
+            <encodings><color column='[federated.medicaid].[none:codes:nk]' /><text column='[federated.medicaid].[sum:assistance_bn:qk]' /></encodings>
+            <style><style-rule element='mark'><format attr='mark-labels-show' value='true' /></style-rule></style>
+          </pane>
+        </panes>
+        <rows>([federated.medicaid].[none:fiscal_year:nk] / [federated.medicaid].[none:codes:nk])</rows>
+        <cols>[federated.medicaid].[sum:assistance_bn:qk]</cols>
+      </table>
+      <simple-id uuid='{820E0566-49D6-53E6-89B6-C9B81189E684}' />
+    </worksheet>
+    <worksheet name="Scorecard">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontsize='13'>Live scorecard, all 50 monthly series, latest scored month</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="live_scores" name='federated.live_scores' />
+          </datasources>
+          <datasource-dependencies datasource='federated.live_scores'>
+          <column datatype='string' name='[model_name]' role='dimension' type='nominal' />
+          <column-instance column='[model_name]' derivation='None' name='[none:model_name:nk]' pivot='key' type='nominal' />
+          <column caption="Median miss %" datatype='real' default-format='n#,##0.0' name='[s_miss]' role='measure' type='quantitative'><calculation class='tableau' formula="MEDIAN([miss_pct])" /></column>
+          <column-instance column='[s_miss]' derivation='User' name='[usr:s_miss:qk]' pivot='key' type='quantitative' />
+          <column caption="Beat baseline %" datatype='real' default-format='n#,##0.0' name='[s_beat]' role='measure' type='quantitative'><calculation class='tableau' formula="AVG(IF [beat_baseline] THEN 100 ELSE 0 END)" /></column>
+          <column-instance column='[s_beat]' derivation='User' name='[usr:s_beat:qk]' pivot='key' type='quantitative' />
+          <column caption="Inside 80% range %" datatype='real' default-format='n#,##0.0' name='[s_in80]' role='measure' type='quantitative'><calculation class='tableau' formula="AVG(IF [inside_80] THEN 100 ELSE 0 END)" /></column>
+          <column-instance column='[s_in80]' derivation='User' name='[usr:s_in80:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+        <filter class='categorical' column='[federated.live_scores].[:Measure Names]'>
+          <groupfilter function='union' user:op='manual'>
+            <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.live_scores].[usr:s_miss:qk]&quot;' />
+            <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.live_scores].[usr:s_beat:qk]&quot;' />
+            <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.live_scores].[usr:s_in80:qk]&quot;' />
+          </groupfilter>
+        </filter>
+          <slices>
+            <column>[federated.live_scores].[:Measure Names]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class='Text' />
+            <encodings><text column='[federated.live_scores].[Multiple Values]' /></encodings>
+            
+          </pane>
+        </panes>
+        <rows>[federated.live_scores].[none:model_name:nk]</rows>
+        <cols>[federated.live_scores].[:Measure Names]</cols>
+      </table>
+      <simple-id uuid='{46569732-59EF-536C-B4FC-978BE7515F24}' />
+    </worksheet>
+    <worksheet name="Versions by period">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontsize='13'>Average miss % for each Ensemble version and the baseline, by period (one-off accounting months left out)</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="forecast_history" name='federated.history' />
+            <datasource name='Parameters' />
+          </datasources>
+          <datasource-dependencies datasource='federated.history'>
+          <column datatype='string' name='[model_name]' role='dimension' type='nominal' />
+          <column-instance column='[model_name]' derivation='None' name='[none:model_name:nk]' pivot='key' type='nominal' />
+          <column datatype='string' name='[period]' role='dimension' type='nominal' />
+          <column-instance column='[period]' derivation='None' name='[none:period:nk]' pivot='key' type='nominal' />
+          <column caption="Avg miss %" datatype='real' default-format='n#,##0.0' name='[v_miss]' role='measure' type='quantitative'><calculation class='tableau' formula="AVG(IF [series_id] = [Parameters].[Series] AND NOT [one_off] THEN [miss_pct] END)" /></column>
+          <column-instance column='[v_miss]' derivation='User' name='[usr:v_miss:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+        <datasource-dependencies datasource='Parameters'>
+          <column caption='Series' datatype='string' name='[Series]' param-domain-type='list' role='measure' type='nominal' value='"mts.total"'><calculation class='tableau' formula='"mts.total"' /></column>
+        </datasource-dependencies>
+        <filter class='categorical' column='[federated.history].[none:model_name:nk]'>
+          <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+            <groupfilter function='member' level='[none:model_name:nk]' member='&quot;Baseline: same month last year&quot;' />
+            <groupfilter function='member' level='[none:model_name:nk]' member='&quot;Ensemble (original)&quot;' />
+            <groupfilter function='member' level='[none:model_name:nk]' member='&quot;Ensemble v1&quot;' />
+            <groupfilter function='member' level='[none:model_name:nk]' member='&quot;Ensemble v2&quot;' />
+            <groupfilter function='member' level='[none:model_name:nk]' member='&quot;Ensemble v3&quot;' />
+            <groupfilter function='member' level='[none:model_name:nk]' member='&quot;Ensemble v4&quot;' />
+            <groupfilter function='member' level='[none:model_name:nk]' member='&quot;Ensemble v5&quot;' />
+            <groupfilter function='member' level='[none:model_name:nk]' member='&quot;Ensemble v6&quot;' />
+          </groupfilter>
+        </filter>
+          <slices>
+            <column>[federated.history].[none:model_name:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class='Square' />
+            <encodings><color column='[federated.history].[usr:v_miss:qk]' /><text column='[federated.history].[usr:v_miss:qk]' /></encodings>
+            <style><style-rule element='mark'><format attr='mark-labels-show' value='true' /></style-rule></style>
+          </pane>
+        </panes>
+        <rows>[federated.history].[none:model_name:nk]</rows>
+        <cols>[federated.history].[none:period:nk]</cols>
+      </table>
+      <simple-id uuid='{868D4BBB-1DAE-59EB-8E8E-F333B4BC0523}' />
+    </worksheet>
+    <worksheet name="Replay by period">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontsize='13'>Replay of total outlays, miss % by period. Red: updated each period. Orange: never updated. Blue: baseline. Built with hindsight in Dec 2026</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="replay_by_period" name='federated.by_period' />
+          </datasources>
+          <datasource-dependencies datasource='federated.by_period'>
+          <column datatype='string' name='[period]' role='dimension' type='nominal' />
+          <column-instance column='[period]' derivation='None' name='[none:period:nk]' pivot='key' type='nominal' />
+          <column datatype='real' name='[miss_pct]' role='measure' type='quantitative' />
+          <column-instance column='[miss_pct]' derivation='Avg' name='[avg:miss_pct:qk]' pivot='key' type='quantitative' />
+          <column datatype='string' name='[line]' role='dimension' type='nominal' />
+          <column-instance column='[line]' derivation='None' name='[none:line:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class='Line' />
+            <encodings><color column='[federated.by_period].[none:line:nk]' /></encodings>
+            
+          </pane>
+        </panes>
+        <rows>[federated.by_period].[avg:miss_pct:qk]</rows>
+        <cols>[federated.by_period].[none:period:nk]</cols>
+      </table>
+      <simple-id uuid='{F038BCCB-9465-5752-8705-87F50B799A4E}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard name="1 Forecast vs actual">
+      <style />
+      <size maxheight='820' maxwidth='1300' minheight='820' minwidth='1300' sizing-mode='fixed' />
+      <zones>
+        <zone h='100000' id='1' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone floating='true' x='800' y='1000' w='98400' h='6860' id='101' type-v2='text'><formatted-text><run bold="true" fontsize='18' fontcolor='#333333'>Federal spending: forecast before each Treasury release, scored when the number arrives</run></formatted-text></zone><zone floating='true' x='800' y='7860' w='29520' h='5880' id='103' mode='compact' param='[Parameters].[Series]' type-v2='paramctrl' /><zone floating='true' x='30320' y='7860' w='68880' h='5880' id='104' type-v2='text'><formatted-text><run fontsize='10' fontcolor='#666666'>Pick a series. Forecasts are published to GitHub before each Monthly Treasury Statement.</run></formatted-text></zone><zone floating='true' x='800' y='13740' w='54120' h='39200' id='106' name="Forecast vs actual" /><zone floating='true' x='54920' y='13740' w='44280' h='39200' id='107' name="Miss by month" /><zone floating='true' x='800' y='52940' w='49200' h='46060' id='109' name="Next 12 months" /><zone floating='true' x='50000' y='52940' w='16400' h='17502' id='112' name="KPI forecast" /><zone floating='true' x='66400' y='52940' w='16400' h='17502' id='113' name="KPI actual" /><zone floating='true' x='82800' y='52940' w='16400' h='17502' id='114' name="KPI miss" /><zone floating='true' x='50000' y='70442' w='49200' h='11054' id='115' name="Commentary result" /><zone floating='true' x='50000' y='81497' w='49200' h='7369' id='116' type-v2='text'><formatted-text><run fontsize='11' fontcolor='#333333'>Why: November 1 fell on a Sunday, so some benefit payments went out in October. v6 adjusts for the payment calendar; the original model does not and missed by $106B.</run></formatted-text></zone><zone floating='true' x='50000' y='88866' w='49200' h='10133' id='117' name="Commentary next" />
+        </zone>
+      </zones>
+      <simple-id uuid='{2CF34561-2978-5927-8670-CDD3F355628D}' />
+    </dashboard>
+    <dashboard name="2 Data checks">
+      <style />
+      <size maxheight='820' maxwidth='1300' minheight='820' minwidth='1300' sizing-mode='fixed' />
+      <zones>
+        <zone h='100000' id='1' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone floating='true' x='800' y='1000' w='98400' h='7840' id='119' type-v2='text'><formatted-text><run bold="true" fontsize='18' fontcolor='#333333'>Two Treasury tables, every month since March 2015, $0 apart</run></formatted-text></zone><zone floating='true' x='800' y='8840' w='29520' h='22540' id='122' name="Months reconciled" /><zone floating='true' x='800' y='31380' w='29520' h='22540' id='123' name="Largest gap" /><zone floating='true' x='30320' y='8840' w='68880' h='45080' id='124' name="Reconciliation gap" /><zone floating='true' x='800' y='53920' w='98400' h='33320' id='125' name="Medicaid codes" /><zone floating='true' x='800' y='87240' w='98400' h='11760' id='126' type-v2='text'><formatted-text><run fontsize='11' fontcolor='#333333'>The daily run stops if outlays by agency and by function differ by more than $5 million in any month. The Medicaid drop was a query that used only the old award codes after HHS moved to code F001 in October 2025.</run></formatted-text></zone>
+        </zone>
+      </zones>
+      <simple-id uuid='{5FA3D736-2E30-58A6-9CAB-F4C3E4B9F089}' />
+    </dashboard>
+    <dashboard name="3 Model scorecard">
+      <style />
+      <size maxheight='820' maxwidth='1300' minheight='820' minwidth='1300' sizing-mode='fixed' />
+      <zones>
+        <zone h='100000' id='1' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone floating='true' x='800' y='1000' w='98400' h='7840' id='128' type-v2='text'><formatted-text><run bold="true" fontsize='18' fontcolor='#333333'>Updating the models every six months cut the miss on total outlays to 8.2%, against 15.6% for the baseline</run></formatted-text></zone><zone floating='true' x='800' y='8840' w='29520' h='5880' id='130' mode='compact' param='[Parameters].[Series]' type-v2='paramctrl' /><zone floating='true' x='30320' y='8840' w='68880' h='5880' id='131' type-v2='text'><formatted-text><run fontsize='10' fontcolor='#666666'>The version matrix follows the series picker; the scorecard covers all 50 series.</run></formatted-text></zone><zone floating='true' x='800' y='14720' w='41328' h='41160' id='133' name="Scorecard" /><zone floating='true' x='42128' y='14720' w='57072' h='41160' id='134' name="Replay by period" /><zone floating='true' x='800' y='55880' w='98400' h='43120' id='135' name="Versions by period" />
+        </zone>
+      </zones>
+      <simple-id uuid='{C34340DA-4B03-55C8-93F0-8FE2EDF6AFCF}' />
+    </dashboard>
+  </dashboards>
+  <windows source-height='30'>
+    <window class='worksheet' name="Forecast vs actual">
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'><card type='columns' /></strip>
+          <strip size='2147483647'><card type='rows' /></strip>
+          <strip size='31'><card type='title' /></strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[Parameters].[Series]' type='parameter' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{56BFA28E-1990-5895-81E6-3FAD4DD5DD6A}' />
+    </window>
+    <window class='worksheet' name="Miss by month">
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'><card type='columns' /></strip>
+          <strip size='2147483647'><card type='rows' /></strip>
+          <strip size='31'><card type='title' /></strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[Parameters].[Series]' type='parameter' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{404C5D59-611E-5E7E-9472-60C6F2001DB1}' />
+    </window>
+    <window class='worksheet' name="Next 12 months">
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'><card type='columns' /></strip>
+          <strip size='2147483647'><card type='rows' /></strip>
+          <strip size='31'><card type='title' /></strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[Parameters].[Series]' type='parameter' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{88632D3E-2CF1-5424-859A-84475C54A42F}' />
+    </window>
+    <window class='worksheet' name="KPI forecast">
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'><card type='columns' /></strip>
+          <strip size='2147483647'><card type='rows' /></strip>
+          <strip size='31'><card type='title' /></strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[Parameters].[Series]' type='parameter' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{8EA6F194-33DA-5A2E-A643-C158D7937EF4}' />
+    </window>
+    <window class='worksheet' name="KPI actual">
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'><card type='columns' /></strip>
+          <strip size='2147483647'><card type='rows' /></strip>
+          <strip size='31'><card type='title' /></strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[Parameters].[Series]' type='parameter' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{99D172D6-65F9-5CA9-8F9A-14A5F272BBA1}' />
+    </window>
+    <window class='worksheet' name="KPI miss">
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'><card type='columns' /></strip>
+          <strip size='2147483647'><card type='rows' /></strip>
+          <strip size='31'><card type='title' /></strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[Parameters].[Series]' type='parameter' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{E1749D5C-88E4-551C-8B06-5DB40861B72B}' />
+    </window>
+    <window class='worksheet' name="Commentary result">
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'><card type='columns' /></strip>
+          <strip size='2147483647'><card type='rows' /></strip>
+          <strip size='31'><card type='title' /></strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[Parameters].[Series]' type='parameter' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{12CE2A10-8299-5947-B45F-CB78F0C008AA}' />
+    </window>
+    <window class='worksheet' name="Commentary next">
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'><card type='columns' /></strip>
+          <strip size='2147483647'><card type='rows' /></strip>
+          <strip size='31'><card type='title' /></strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[Parameters].[Series]' type='parameter' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{2F09AF2A-CB02-58AE-9764-BB9964DC5304}' />
+    </window>
+    <window class='worksheet' name="Reconciliation gap">
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'><card type='columns' /></strip>
+          <strip size='2147483647'><card type='rows' /></strip>
+          <strip size='31'><card type='title' /></strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[Parameters].[Series]' type='parameter' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{69D33A33-1549-533D-8299-AE2AD46B6248}' />
+    </window>
+    <window class='worksheet' name="Months reconciled">
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'><card type='columns' /></strip>
+          <strip size='2147483647'><card type='rows' /></strip>
+          <strip size='31'><card type='title' /></strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[Parameters].[Series]' type='parameter' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{AFF66D95-B01E-5AFD-AC56-F73F3857AEE5}' />
+    </window>
+    <window class='worksheet' name="Largest gap">
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'><card type='columns' /></strip>
+          <strip size='2147483647'><card type='rows' /></strip>
+          <strip size='31'><card type='title' /></strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[Parameters].[Series]' type='parameter' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{EAC62F3B-CA5B-54CC-953A-CE67E0178102}' />
+    </window>
+    <window class='worksheet' name="Medicaid codes">
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'><card type='columns' /></strip>
+          <strip size='2147483647'><card type='rows' /></strip>
+          <strip size='31'><card type='title' /></strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[Parameters].[Series]' type='parameter' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{3AC92EF0-B637-5FB1-B05A-57CA31173350}' />
+    </window>
+    <window class='worksheet' name="Scorecard">
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'><card type='columns' /></strip>
+          <strip size='2147483647'><card type='rows' /></strip>
+          <strip size='31'><card type='title' /></strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[Parameters].[Series]' type='parameter' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{AF3E161B-B262-5A82-8E93-C20C8B6FA10F}' />
+    </window>
+    <window class='worksheet' name="Versions by period">
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'><card type='columns' /></strip>
+          <strip size='2147483647'><card type='rows' /></strip>
+          <strip size='31'><card type='title' /></strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[Parameters].[Series]' type='parameter' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{EBA6C09F-95EA-5493-BEE0-3D2C5D3A2441}' />
+    </window>
+    <window class='worksheet' name="Replay by period">
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'><card type='columns' /></strip>
+          <strip size='2147483647'><card type='rows' /></strip>
+          <strip size='31'><card type='title' /></strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[Parameters].[Series]' type='parameter' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{4DD060CD-8D50-5F7E-A89A-DD64BFD05A25}' />
+    </window>
+    <window class='dashboard' maximized='true' name="1 Forecast vs actual">
+      <viewpoints><viewpoint name="Forecast vs actual"><zoom type='entire-view' /></viewpoint><viewpoint name="Miss by month"><zoom type='entire-view' /></viewpoint><viewpoint name="Next 12 months"><zoom type='entire-view' /></viewpoint><viewpoint name="KPI forecast"><zoom type='entire-view' /></viewpoint><viewpoint name="KPI actual"><zoom type='entire-view' /></viewpoint><viewpoint name="KPI miss"><zoom type='entire-view' /></viewpoint><viewpoint name="Commentary result"><zoom type='entire-view' /></viewpoint><viewpoint name="Commentary next"><zoom type='entire-view' /></viewpoint></viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{DEB64550-D79D-522F-B991-0F49C3CA2869}' />
+    </window>
+    <window class='dashboard' name="2 Data checks">
+      <viewpoints><viewpoint name="Months reconciled"><zoom type='entire-view' /></viewpoint><viewpoint name="Largest gap"><zoom type='entire-view' /></viewpoint><viewpoint name="Reconciliation gap"><zoom type='entire-view' /></viewpoint><viewpoint name="Medicaid codes"><zoom type='entire-view' /></viewpoint></viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{C7105A0F-E016-548E-8417-D47C5E21AFBE}' />
+    </window>
+    <window class='dashboard' name="3 Model scorecard">
+      <viewpoints><viewpoint name="Scorecard"><zoom type='entire-view' /></viewpoint><viewpoint name="Replay by period"><zoom type='entire-view' /></viewpoint><viewpoint name="Versions by period"><zoom type='entire-view' /></viewpoint></viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{4AD6629F-1D93-5A1F-88FA-091D62FC7CCD}' />
+    </window>
+  </windows>
+</workbook>
